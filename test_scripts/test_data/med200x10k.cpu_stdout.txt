@@ -1,0 +1,275 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Nov  1 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    ceto (AVX2, FMA3, 1007 GB RAM)
+Command: ./build_gpu_dbg/iqtree3 -s test_scripts/test_data/med200x10k.phy -m HKY -nt 1 -redo -seed 42
+Seed:    42 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Mon Nov  2 10:56:06 2026
+Kernel:  AVX+FMA - 1 threads (72 CPU cores detected)
+
+HINT: Use -nt option to specify number of threads because your CPU has 72 cores!
+HINT: -nt AUTO will automatically determine the best number of threads to use.
+
+Reading alignment file test_scripts/test_data/med200x10k.phy ... Phylip format detected
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.0366609 secs using 55.15% CPU
+Alignment has 200 sequences with 10000 columns, 10000 distinct patterns
+10000 parsimony-informative, 0 singleton sites, 0 constant sites
+          Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.0119228 secs using 99.98% CPU
+   1  taxon000    0.00%    passed     35.35%
+   2  taxon001    0.00%    passed     35.10%
+   3  taxon002    0.00%    passed     36.10%
+   4  taxon003    0.00%    failed      3.30%
+   5  taxon004    0.00%    passed     84.64%
+   6  taxon005    0.00%    passed     85.07%
+   7  taxon006    0.00%    passed      6.56%
+   8  taxon007    0.00%    passed     53.01%
+   9  taxon008    0.00%    passed     54.22%
+  10  taxon009    0.00%    failed      4.47%
+  11  taxon010    0.00%    passed     87.48%
+  12  taxon011    0.00%    passed     52.76%
+  13  taxon012    0.00%    passed     73.46%
+  14  taxon013    0.00%    passed     81.64%
+  15  taxon014    0.00%    passed     24.99%
+  16  taxon015    0.00%    passed     38.91%
+  17  taxon016    0.00%    passed     61.61%
+  18  taxon017    0.00%    passed     66.06%
+  19  taxon018    0.00%    passed     19.06%
+  20  taxon019    0.00%    passed     20.12%
+  21  taxon020    0.00%    passed     60.29%
+  22  taxon021    0.00%    passed     96.75%
+  23  taxon022    0.00%    passed     39.15%
+  24  taxon023    0.00%    passed     87.80%
+  25  taxon024    0.00%    passed     80.88%
+  26  taxon025    0.00%    passed     27.16%
+  27  taxon026    0.00%    passed     59.24%
+  28  taxon027    0.00%    passed     72.49%
+  29  taxon028    0.00%    passed     13.71%
+  30  taxon029    0.00%    failed      0.35%
+  31  taxon030    0.00%    passed     59.70%
+  32  taxon031    0.00%    passed     46.62%
+  33  taxon032    0.00%    passed     56.98%
+  34  taxon033    0.00%    passed     76.42%
+  35  taxon034    0.00%    passed     58.99%
+  36  taxon035    0.00%    passed     61.74%
+  37  taxon036    0.00%    passed     79.05%
+  38  taxon037    0.00%    failed      0.12%
+  39  taxon038    0.00%    passed     57.60%
+  40  taxon039    0.00%    passed     54.72%
+  41  taxon040    0.00%    passed     97.38%
+  42  taxon041    0.00%    passed      9.09%
+  43  taxon042    0.00%    passed     88.78%
+  44  taxon043    0.00%    failed      1.11%
+  45  taxon044    0.00%    passed     12.63%
+  46  taxon045    0.00%    passed     57.27%
+  47  taxon046    0.00%    passed     86.58%
+  48  taxon047    0.00%    passed      9.99%
+  49  taxon048    0.00%    passed     93.33%
+  50  taxon049    0.00%    passed     11.39%
+  51  taxon050    0.00%    passed     46.00%
+  52  taxon051    0.00%    passed     74.31%
+  53  taxon052    0.00%    passed     95.14%
+  54  taxon053    0.00%    passed     56.25%
+  55  taxon054    0.00%    failed      3.77%
+  56  taxon055    0.00%    passed     76.90%
+  57  taxon056    0.00%    failed      4.02%
+  58  taxon057    0.00%    failed      3.89%
+  59  taxon058    0.00%    passed     33.49%
+  60  taxon059    0.00%    passed     29.45%
+  61  taxon060    0.00%    passed     97.31%
+  62  taxon061    0.00%    passed     39.82%
+  63  taxon062    0.00%    passed     96.63%
+  64  taxon063    0.00%    passed     21.97%
+  65  taxon064    0.00%    passed     66.77%
+  66  taxon065    0.00%    passed     34.44%
+  67  taxon066    0.00%    passed     10.49%
+  68  taxon067    0.00%    passed     54.24%
+  69  taxon068    0.00%    passed     99.34%
+  70  taxon069    0.00%    passed     64.83%
+  71  taxon070    0.00%    failed      0.53%
+  72  taxon071    0.00%    passed     21.54%
+  73  taxon072    0.00%    passed     43.67%
+  74  taxon073    0.00%    passed      9.55%
+  75  taxon074    0.00%    passed     93.75%
+  76  taxon075    0.00%    passed     48.95%
+  77  taxon076    0.00%    passed     12.51%
+  78  taxon077    0.00%    passed     53.68%
+  79  taxon078    0.00%    passed     97.89%
+  80  taxon079    0.00%    passed     48.87%
+  81  taxon080    0.00%    passed     60.66%
+  82  taxon081    0.00%    passed     79.46%
+  83  taxon082    0.00%    passed     83.39%
+  84  taxon083    0.00%    failed      2.46%
+  85  taxon084    0.00%    passed     29.06%
+  86  taxon085    0.00%    passed     18.78%
+  87  taxon086    0.00%    passed     72.34%
+  88  taxon087    0.00%    passed     38.67%
+  89  taxon088    0.00%    passed     58.32%
+  90  taxon089    0.00%    passed     18.91%
+  91  taxon090    0.00%    passed     13.47%
+  92  taxon091    0.00%    passed     34.42%
+  93  taxon092    0.00%    passed     43.06%
+  94  taxon093    0.00%    passed     80.38%
+  95  taxon094    0.00%    passed     53.30%
+  96  taxon095    0.00%    passed     28.32%
+  97  taxon096    0.00%    passed     89.92%
+  98  taxon097    0.00%    passed      5.87%
+  99  taxon098    0.00%    passed     57.38%
+ 100  taxon099    0.00%    passed     97.32%
+ 101  taxon100    0.00%    passed     27.07%
+ 102  taxon101    0.00%    passed      8.17%
+ 103  taxon102    0.00%    passed     78.59%
+ 104  taxon103    0.00%    passed     23.70%
+ 105  taxon104    0.00%    passed     35.23%
+ 106  taxon105    0.00%    passed     91.90%
+ 107  taxon106    0.00%    passed     58.24%
+ 108  taxon107    0.00%    passed     76.41%
+ 109  taxon108    0.00%    passed     98.47%
+ 110  taxon109    0.00%    passed     11.19%
+ 111  taxon110    0.00%    passed     39.94%
+ 112  taxon111    0.00%    passed     71.39%
+ 113  taxon112    0.00%    passed     45.81%
+ 114  taxon113    0.00%    failed      3.41%
+ 115  taxon114    0.00%    passed     45.38%
+ 116  taxon115    0.00%    passed     47.36%
+ 117  taxon116    0.00%    passed     46.22%
+ 118  taxon117    0.00%    passed     93.69%
+ 119  taxon118    0.00%    passed     45.20%
+ 120  taxon119    0.00%    passed     98.13%
+ 121  taxon120    0.00%    passed     30.86%
+ 122  taxon121    0.00%    passed     50.38%
+ 123  taxon122    0.00%    passed     91.36%
+ 124  taxon123    0.00%    passed     60.22%
+ 125  taxon124    0.00%    passed     92.35%
+ 126  taxon125    0.00%    passed     94.95%
+ 127  taxon126    0.00%    passed     49.53%
+ 128  taxon127    0.00%    passed     45.10%
+ 129  taxon128    0.00%    passed     21.34%
+ 130  taxon129    0.00%    passed     40.21%
+ 131  taxon130    0.00%    passed     14.87%
+ 132  taxon131    0.00%    passed     45.27%
+ 133  taxon132    0.00%    passed     70.62%
+ 134  taxon133    0.00%    passed     66.92%
+ 135  taxon134    0.00%    passed     22.66%
+ 136  taxon135    0.00%    passed     69.94%
+ 137  taxon136    0.00%    passed     91.57%
+ 138  taxon137    0.00%    passed     89.51%
+ 139  taxon138    0.00%    passed      8.66%
+ 140  taxon139    0.00%    passed     52.76%
+ 141  taxon140    0.00%    passed     96.10%
+ 142  taxon141    0.00%    passed     67.96%
+ 143  taxon142    0.00%    passed     21.76%
+ 144  taxon143    0.00%    passed     13.91%
+ 145  taxon144    0.00%    passed     10.14%
+ 146  taxon145    0.00%    passed     50.67%
+ 147  taxon146    0.00%    passed     77.26%
+ 148  taxon147    0.00%    passed     22.99%
+ 149  taxon148    0.00%    passed     17.29%
+ 150  taxon149    0.00%    passed     87.30%
+ 151  taxon150    0.00%    passed     49.14%
+ 152  taxon151    0.00%    passed     29.72%
+ 153  taxon152    0.00%    passed     72.82%
+ 154  taxon153    0.00%    passed     11.56%
+ 155  taxon154    0.00%    passed      6.85%
+ 156  taxon155    0.00%    passed     99.98%
+ 157  taxon156    0.00%    passed     74.31%
+ 158  taxon157    0.00%    passed     11.33%
+ 159  taxon158    0.00%    passed     45.92%
+ 160  taxon159    0.00%    passed     73.28%
+ 161  taxon160    0.00%    passed     72.18%
+ 162  taxon161    0.00%    passed     28.84%
+ 163  taxon162    0.00%    passed     48.30%
+ 164  taxon163    0.00%    passed     50.73%
+ 165  taxon164    0.00%    passed     89.97%
+ 166  taxon165    0.00%    passed     88.81%
+ 167  taxon166    0.00%    passed     69.72%
+ 168  taxon167    0.00%    passed     35.67%
+ 169  taxon168    0.00%    passed     44.23%
+ 170  taxon169    0.00%    passed     75.76%
+ 171  taxon170    0.00%    passed     34.91%
+ 172  taxon171    0.00%    passed     62.74%
+ 173  taxon172    0.00%    passed     50.71%
+ 174  taxon173    0.00%    passed     56.30%
+ 175  taxon174    0.00%    passed     89.49%
+ 176  taxon175    0.00%    passed     89.39%
+ 177  taxon176    0.00%    passed     45.07%
+ 178  taxon177    0.00%    passed     49.07%
+ 179  taxon178    0.00%    passed     56.79%
+ 180  taxon179    0.00%    passed     37.44%
+ 181  taxon180    0.00%    passed     33.92%
+ 182  taxon181    0.00%    passed     19.02%
+ 183  taxon182    0.00%    passed     36.54%
+ 184  taxon183    0.00%    passed     14.38%
+ 185  taxon184    0.00%    passed     83.03%
+ 186  taxon185    0.00%    failed      0.06%
+ 187  taxon186    0.00%    passed     42.42%
+ 188  taxon187    0.00%    passed     57.30%
+ 189  taxon188    0.00%    passed     23.28%
+ 190  taxon189    0.00%    passed     60.94%
+ 191  taxon190    0.00%    passed      5.84%
+ 192  taxon191    0.00%    passed     95.45%
+ 193  taxon192    0.00%    passed     80.80%
+ 194  taxon193    0.00%    passed      8.20%
+ 195  taxon194    0.00%    passed     25.25%
+ 196  taxon195    0.00%    passed     51.62%
+ 197  taxon196    0.00%    passed     36.58%
+ 198  taxon197    0.00%    passed     12.36%
+ 199  taxon198    0.00%    passed     92.72%
+ 200  taxon199    0.00%    passed     65.54%
+****  TOTAL       0.00%  12 sequences failed composition chi2 test (p-value<5%; df=3)
+Checking for duplicate sequences: done in 0.012259 secs using 93.52% CPU
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.400 seconds
+
+NOTE: 64 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -2831300.856
+2. Current log-likelihood: -2772351.377
+3. Current log-likelihood: -2772193.140
+4. Current log-likelihood: -2772172.779
+5. Current log-likelihood: -2772166.227
+6. Current log-likelihood: -2772163.413
+7. Current log-likelihood: -2772162.125
+8. Current log-likelihood: -2772160.869
+9. Current log-likelihood: -2772160.105
+10. Current log-likelihood: -2772159.704
+11. Current log-likelihood: -2772159.504
+Optimal log-likelihood: -2772159.325
+Rate parameters:  A-C: 1.00000  A-G: 1.05779  A-T: 1.00000  C-G: 1.00000  C-T: 1.05779  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+Parameters optimization took 11 rounds (7.865 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.635047 secs using 99.99% CPU
+Computing ML distances took 0.650546 sec (of wall-clock time) 0.650474 sec (of CPU time)
+WARNING: Some pairwise ML distances are too long (saturated)
+Setting up auxiliary I and S matrices: done in 0.00114083 secs using 449.4% CPU
+Constructing RapidNJ tree: done in 0.00246787 secs using 99.96% CPU
+Computing RapidNJ tree took 0.003673 sec (of wall-clock time) 0.007658 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -2772012.873
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 47.551 second
+Computing log-likelihood of 98 initial trees ... 42.608 seconds
+Current best score: -2772012.873
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -2771988.131
+Iteration 10 / LogL: -2772175.029 / Time: 0h:9m:39s
+Iteration 20 / LogL: -2772176.144 / Time: 0h:16m:41s
+Finish initializing candidate tree set (20)
+Current best tree score: -2771988.131 / CPU time: 969.348
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 28: -2771975.545
+Iteration 30 / LogL: -2771987.985 / Time: 0h:24m:28s (1h:22m:42s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 31: -2771970.654

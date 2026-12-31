@@ -1,0 +1,142 @@
+IQ-TREE 3.1.4 built Nov  9 2026
+
+Input file name: ../test_scripts/test_data/prot_M126_27_269.phy
+User tree file name: /tmp/prot_cpu_tree.txt
+Type of analysis: tree reconstruction
+Random seed number: 502139
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 27 sequences with 269 amino-acid sites
+Number of constant sites: 104 (= 38.6617% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 104 (= 38.6617% of all sites)
+Number of parsimony informative sites: 125
+Number of distinct site patterns: 184
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: WAG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.4283
+
+ Category  Relative_rate  Proportion
+  1         0.0210         0.2500
+  2         0.2026         0.2500
+  3         0.7602         0.2500
+  4         3.0163         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -5030.7555 (s.e. 290.6878)
+Unconstrained log-likelihood (without tree): -1315.6140
+Number of free parameters (#branches + #model parameters): 52
+Akaike information criterion (AIC) score: 10165.5109
+Corrected Akaike information criterion (AICc) score: 10191.0294
+Bayesian information criterion (BIC) score: 10352.4359
+
+Total tree length (sum of branch lengths): 4.2775
+Sum of internal branch lengths: 1.1698 (27.3477% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Acrasis_rosea' is drawn at root
+
++--------------Acrasis_rosea
+|
+|                              +--Arabidopsis_thaliana
+|                +-------------|
+|                |             +--Nicotiana_tabacum
+|             +--|
+|             |  +---------------Phytophthora_capcisi
+|          +--|
+|          |  |                  +----------Caenorhabditis_elegans
+|          |  |              +---|
+|          |  |              |   +-----Homo_sapiens
+|          |  |           +--|
+|          |  |           |  |  +----Podospora_anserina
+|          |  |           |  +--|
+|          |  |           |     +--------Schizosaccharomyces_pombe
+|          |  |        +--|
+|          |  |        |  +-----------Cyanophora_paradoxa
+|          |  |     +--|
+|          |  |     |  +----------------------------------Trichomonas_vaginalis
+|          |  |  +--|
+|          |  |  |  +------------Porphyra_purpurea
+|          |  +--|
+|          |     |    +-------Dictyostelium_discoideum
+|          |     +----|
+|          |          +----Physarum_polycephalum
+|       +--|
+|       |  |     +-----------Euglena_gracilis
+|       |  |  +--|
+|       |  |  |  +------------Trypanosoma_brucei
+|       |  +--|
+|       |     +---------------Stylonychia_lemnae
+|   +---|
+|   |   |      +-------------------Blastocystis_hominis
+|   |   |  +---|
+|   |   |  |   |  +---------------Entamoeba_histolytica
+|   |   |  |   +--|
+|   |   |  |      +---------------Tetrahymena_pyriformis
+|   |   +--|
+|   |      |          +--------------Cryptosporidium_parvum
+|   |      |  +-------|
+|   |      |  |       +------------------Plasmodium_falciparum
+|   |      +--|
+|   |         |              +--Dinenympha_exilis
+|   |         +--------------|
+|   |                        +----oxymonad
++---|
+|   |                             +--------Giardia_lamblia
+|   +-----------------------------|
+|                                 |    +------------------Hexamita_inflata
+|                                 +----|
+|                                      +------Spironucleus_barkhanus
+|
++-------------------Naegleria_andersoni
+
+Tree in newick format:
+
+(Acrasis_rosea:0.1452702891,((((((Arabidopsis_thaliana:0.0154680825,Nicotiana_tabacum:0.0103381131):0.1354878887,Phytophthora_capcisi:0.1500897726):0.0361215262,((((((Caenorhabditis_elegans:0.1094766086,Homo_sapiens:0.0581034409):0.0369866738,(Podospora_anserina:0.0547434770,Schizosaccharomyces_pombe:0.0885849567):0.0269232943):0.0196909277,Cyanophora_paradoxa:0.1114639940):0.0292087404,Trichomonas_vaginalis:0.3242709017):0.0078869714,Porphyra_purpurea:0.1273873569):0.0106350449,(Dictyostelium_discoideum:0.0767570769,Physarum_polycephalum:0.0494015097):0.0508799721):0.0122834177):0.0305125774,((Euglena_gracilis:0.1138856602,Trypanosoma_brucei:0.1277769348):0.0129178223,Stylonychia_lemnae:0.1494861230):0.0231652012):0.0230373080,((Blastocystis_hominis:0.1851039561,(Entamoeba_histolytica:0.1488996454,Tetrahymena_pyriformis:0.1549800441):0.0185568709):0.0371675200,((Cryptosporidium_parvum:0.1429909522,Plasmodium_falciparum:0.1767887808):0.0737327627,(Dinenympha_exilis:0.0237594658,oxymonad:0.0469469961):0.1394851363):0.0110935646):0.0244653095):0.0376419465,(Giardia_lamblia:0.0896745532,(Hexamita_inflata:0.1764559996,Spironucleus_barkhanus:0.0650235334):0.0544985315):0.2805512606):0.0368699665,Naegleria_andersoni:0.1845807381);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t ../test_scripts/test_data/prot_M126_27_269.phy.treefile -m "WAG+G4{0.4283}" --length 269
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s ../test_scripts/test_data/prot_M126_27_269.phy --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s ../test_scripts/test_data/prot_M126_27_269.phy --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Nov  9 21:47:16 2026
+Total CPU time used: 112.711 seconds (0h:1m:52s)
+Total wall-clock time used: 58.6243 seconds (0h:0m:58s)
+

@@ -1,0 +1,306 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Nov  1 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    ceto (AVX2, FMA3, 1007 GB RAM)
+Command: ./build_gpu_try/iqtree3 -s test_scripts/test_data/med200x10k.phy -m HKY -nt 1 -redo -seed 42 -n 20 -v --kernel-gpu
+Seed:    42 (Using SPRNG - Scalable Parallel Random Number Generator)
+
+64 bit Linear Congruential Generator with Prime Addend
+
+ 	seed = 42, stream_number = 0	parameter = 0
+
+Time:    Mon Nov  2 15:38:11 2026
+Kernel:  AVX+FMA - 1 threads (72 CPU cores detected)
+
+HINT: Use -nt option to specify number of threads because your CPU has 72 cores!
+HINT: -nt AUTO will automatically determine the best number of threads to use.
+
+Reading alignment file test_scripts/test_data/med200x10k.phy ... Phylip format detected
+Duplicate sequence name check took 0.000035 seconds.
+Sequence Type detection took 0.099492 seconds.
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.038156 secs using 67.63% CPU
+Time to read input file was 0.239917 sec.
+Time to count constant sites was 0.000040 sec.
+Alignment has 200 sequences with 10000 columns, 10000 distinct patterns
+10000 parsimony-informative, 0 singleton sites, 0 constant sites
+Alignment state count time was 0.002699 seconds.
+Empirical state frequencies: 0.2503575000 0.2495920000 0.2504575000 0.2495930000 
+          Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.0126719 secs using 99.97% CPU
+   1  taxon000    0.00%    passed     35.35%
+   2  taxon001    0.00%    passed     35.10%
+   3  taxon002    0.00%    passed     36.10%
+   4  taxon003    0.00%    failed      3.30%
+   5  taxon004    0.00%    passed     84.64%
+   6  taxon005    0.00%    passed     85.07%
+   7  taxon006    0.00%    passed      6.56%
+   8  taxon007    0.00%    passed     53.01%
+   9  taxon008    0.00%    passed     54.22%
+  10  taxon009    0.00%    failed      4.47%
+  11  taxon010    0.00%    passed     87.48%
+  12  taxon011    0.00%    passed     52.76%
+  13  taxon012    0.00%    passed     73.46%
+  14  taxon013    0.00%    passed     81.64%
+  15  taxon014    0.00%    passed     24.99%
+  16  taxon015    0.00%    passed     38.91%
+  17  taxon016    0.00%    passed     61.61%
+  18  taxon017    0.00%    passed     66.06%
+  19  taxon018    0.00%    passed     19.06%
+  20  taxon019    0.00%    passed     20.12%
+  21  taxon020    0.00%    passed     60.29%
+  22  taxon021    0.00%    passed     96.75%
+  23  taxon022    0.00%    passed     39.15%
+  24  taxon023    0.00%    passed     87.80%
+  25  taxon024    0.00%    passed     80.88%
+  26  taxon025    0.00%    passed     27.16%
+  27  taxon026    0.00%    passed     59.24%
+  28  taxon027    0.00%    passed     72.49%
+  29  taxon028    0.00%    passed     13.71%
+  30  taxon029    0.00%    failed      0.35%
+  31  taxon030    0.00%    passed     59.70%
+  32  taxon031    0.00%    passed     46.62%
+  33  taxon032    0.00%    passed     56.98%
+  34  taxon033    0.00%    passed     76.42%
+  35  taxon034    0.00%    passed     58.99%
+  36  taxon035    0.00%    passed     61.74%
+  37  taxon036    0.00%    passed     79.05%
+  38  taxon037    0.00%    failed      0.12%
+  39  taxon038    0.00%    passed     57.60%
+  40  taxon039    0.00%    passed     54.72%
+  41  taxon040    0.00%    passed     97.38%
+  42  taxon041    0.00%    passed      9.09%
+  43  taxon042    0.00%    passed     88.78%
+  44  taxon043    0.00%    failed      1.11%
+  45  taxon044    0.00%    passed     12.63%
+  46  taxon045    0.00%    passed     57.27%
+  47  taxon046    0.00%    passed     86.58%
+  48  taxon047    0.00%    passed      9.99%
+  49  taxon048    0.00%    passed     93.33%
+  50  taxon049    0.00%    passed     11.39%
+  51  taxon050    0.00%    passed     46.00%
+  52  taxon051    0.00%    passed     74.31%
+  53  taxon052    0.00%    passed     95.14%
+  54  taxon053    0.00%    passed     56.25%
+  55  taxon054    0.00%    failed      3.77%
+  56  taxon055    0.00%    passed     76.90%
+  57  taxon056    0.00%    failed      4.02%
+  58  taxon057    0.00%    failed      3.89%
+  59  taxon058    0.00%    passed     33.49%
+  60  taxon059    0.00%    passed     29.45%
+  61  taxon060    0.00%    passed     97.31%
+  62  taxon061    0.00%    passed     39.82%
+  63  taxon062    0.00%    passed     96.63%
+  64  taxon063    0.00%    passed     21.97%
+  65  taxon064    0.00%    passed     66.77%
+  66  taxon065    0.00%    passed     34.44%
+  67  taxon066    0.00%    passed     10.49%
+  68  taxon067    0.00%    passed     54.24%
+  69  taxon068    0.00%    passed     99.34%
+  70  taxon069    0.00%    passed     64.83%
+  71  taxon070    0.00%    failed      0.53%
+  72  taxon071    0.00%    passed     21.54%
+  73  taxon072    0.00%    passed     43.67%
+  74  taxon073    0.00%    passed      9.55%
+  75  taxon074    0.00%    passed     93.75%
+  76  taxon075    0.00%    passed     48.95%
+  77  taxon076    0.00%    passed     12.51%
+  78  taxon077    0.00%    passed     53.68%
+  79  taxon078    0.00%    passed     97.89%
+  80  taxon079    0.00%    passed     48.87%
+  81  taxon080    0.00%    passed     60.66%
+  82  taxon081    0.00%    passed     79.46%
+  83  taxon082    0.00%    passed     83.39%
+  84  taxon083    0.00%    failed      2.46%
+  85  taxon084    0.00%    passed     29.06%
+  86  taxon085    0.00%    passed     18.78%
+  87  taxon086    0.00%    passed     72.34%
+  88  taxon087    0.00%    passed     38.67%
+  89  taxon088    0.00%    passed     58.32%
+  90  taxon089    0.00%    passed     18.91%
+  91  taxon090    0.00%    passed     13.47%
+  92  taxon091    0.00%    passed     34.42%
+  93  taxon092    0.00%    passed     43.06%
+  94  taxon093    0.00%    passed     80.38%
+  95  taxon094    0.00%    passed     53.30%
+  96  taxon095    0.00%    passed     28.32%
+  97  taxon096    0.00%    passed     89.92%
+  98  taxon097    0.00%    passed      5.87%
+  99  taxon098    0.00%    passed     57.38%
+ 100  taxon099    0.00%    passed     97.32%
+ 101  taxon100    0.00%    passed     27.07%
+ 102  taxon101    0.00%    passed      8.17%
+ 103  taxon102    0.00%    passed     78.59%
+ 104  taxon103    0.00%    passed     23.70%
+ 105  taxon104    0.00%    passed     35.23%
+ 106  taxon105    0.00%    passed     91.90%
+ 107  taxon106    0.00%    passed     58.24%
+ 108  taxon107    0.00%    passed     76.41%
+ 109  taxon108    0.00%    passed     98.47%
+ 110  taxon109    0.00%    passed     11.19%
+ 111  taxon110    0.00%    passed     39.94%
+ 112  taxon111    0.00%    passed     71.39%
+ 113  taxon112    0.00%    passed     45.81%
+ 114  taxon113    0.00%    failed      3.41%
+ 115  taxon114    0.00%    passed     45.38%
+ 116  taxon115    0.00%    passed     47.36%
+ 117  taxon116    0.00%    passed     46.22%
+ 118  taxon117    0.00%    passed     93.69%
+ 119  taxon118    0.00%    passed     45.20%
+ 120  taxon119    0.00%    passed     98.13%
+ 121  taxon120    0.00%    passed     30.86%
+ 122  taxon121    0.00%    passed     50.38%
+ 123  taxon122    0.00%    passed     91.36%
+ 124  taxon123    0.00%    passed     60.22%
+ 125  taxon124    0.00%    passed     92.35%
+ 126  taxon125    0.00%    passed     94.95%
+ 127  taxon126    0.00%    passed     49.53%
+ 128  taxon127    0.00%    passed     45.10%
+ 129  taxon128    0.00%    passed     21.34%
+ 130  taxon129    0.00%    passed     40.21%
+ 131  taxon130    0.00%    passed     14.87%
+ 132  taxon131    0.00%    passed     45.27%
+ 133  taxon132    0.00%    passed     70.62%
+ 134  taxon133    0.00%    passed     66.92%
+ 135  taxon134    0.00%    passed     22.66%
+ 136  taxon135    0.00%    passed     69.94%
+ 137  taxon136    0.00%    passed     91.57%
+ 138  taxon137    0.00%    passed     89.51%
+ 139  taxon138    0.00%    passed      8.66%
+ 140  taxon139    0.00%    passed     52.76%
+ 141  taxon140    0.00%    passed     96.10%
+ 142  taxon141    0.00%    passed     67.96%
+ 143  taxon142    0.00%    passed     21.76%
+ 144  taxon143    0.00%    passed     13.91%
+ 145  taxon144    0.00%    passed     10.14%
+ 146  taxon145    0.00%    passed     50.67%
+ 147  taxon146    0.00%    passed     77.26%
+ 148  taxon147    0.00%    passed     22.99%
+ 149  taxon148    0.00%    passed     17.29%
+ 150  taxon149    0.00%    passed     87.30%
+ 151  taxon150    0.00%    passed     49.14%
+ 152  taxon151    0.00%    passed     29.72%
+ 153  taxon152    0.00%    passed     72.82%
+ 154  taxon153    0.00%    passed     11.56%
+ 155  taxon154    0.00%    passed      6.85%
+ 156  taxon155    0.00%    passed     99.98%
+ 157  taxon156    0.00%    passed     74.31%
+ 158  taxon157    0.00%    passed     11.33%
+ 159  taxon158    0.00%    passed     45.92%
+ 160  taxon159    0.00%    passed     73.28%
+ 161  taxon160    0.00%    passed     72.18%
+ 162  taxon161    0.00%    passed     28.84%
+ 163  taxon162    0.00%    passed     48.30%
+ 164  taxon163    0.00%    passed     50.73%
+ 165  taxon164    0.00%    passed     89.97%
+ 166  taxon165    0.00%    passed     88.81%
+ 167  taxon166    0.00%    passed     69.72%
+ 168  taxon167    0.00%    passed     35.67%
+ 169  taxon168    0.00%    passed     44.23%
+ 170  taxon169    0.00%    passed     75.76%
+ 171  taxon170    0.00%    passed     34.91%
+ 172  taxon171    0.00%    passed     62.74%
+ 173  taxon172    0.00%    passed     50.71%
+ 174  taxon173    0.00%    passed     56.30%
+ 175  taxon174    0.00%    passed     89.49%
+ 176  taxon175    0.00%    passed     89.39%
+ 177  taxon176    0.00%    passed     45.07%
+ 178  taxon177    0.00%    passed     49.07%
+ 179  taxon178    0.00%    passed     56.79%
+ 180  taxon179    0.00%    passed     37.44%
+ 181  taxon180    0.00%    passed     33.92%
+ 182  taxon181    0.00%    passed     19.02%
+ 183  taxon182    0.00%    passed     36.54%
+ 184  taxon183    0.00%    passed     14.38%
+ 185  taxon184    0.00%    passed     83.03%
+ 186  taxon185    0.00%    failed      0.06%
+ 187  taxon186    0.00%    passed     42.42%
+ 188  taxon187    0.00%    passed     57.30%
+ 189  taxon188    0.00%    passed     23.28%
+ 190  taxon189    0.00%    passed     60.94%
+ 191  taxon190    0.00%    passed      5.84%
+ 192  taxon191    0.00%    passed     95.45%
+ 193  taxon192    0.00%    passed     80.80%
+ 194  taxon193    0.00%    passed      8.20%
+ 195  taxon194    0.00%    passed     25.25%
+ 196  taxon195    0.00%    passed     51.62%
+ 197  taxon196    0.00%    passed     36.58%
+ 198  taxon197    0.00%    passed     12.36%
+ 199  taxon198    0.00%    passed     92.72%
+ 200  taxon199    0.00%    passed     65.54%
+****  TOTAL       0.00%  12 sequences failed composition chi2 test (p-value<5%; df=3)
+Hashing sequences took 0.013 wall-clock seconds
+Checking for duplicate sequences took 0.000 wall-clock seconds
+Checking for duplicate sequences: done in 0.0133469 secs using 99.99% CPU
+Printing alignment to phylip file  took 0.065 sec
+Alignment state count time was 0.003 seconds.
+Empirical state frequencies: 0.2503575000 0.2495920000 0.2504575000 0.2495930000 
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.4216489792 seconds
+Parsimony of PLL Parsimony tree was 1084583
+Alignment state count time was 0.0030419827 seconds.
+Empirical state frequencies: 0.2503575000 0.2495920000 0.2504575000 0.2495930000 
+
+ML-TREE SEARCH START WITH THE FOLLOWING PARAMETERS:
+Model of evolution: HKY+F with counted frequencies (401 free parameters)
+Fixed branch lengths: No
+Tree search algorithm: Stochastic nearest neighbor interchange
+Termination condition: 20 iterations
+NNI assessed on: 5 branches
+Phylogenetic likelihood library: No
+Branch length optimization method: Newton
+Number of Newton-Raphson steps in NNI evaluation and branch length optimization: 10 / 10
+SSE instructions: Yes
+
+NOTE: 64 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.1000000000)
+1. Initial log-likelihood: -inf (took 0.4368920326 wall-clock sec)
+Rate parameters:  A-C: 1.00000  A-G: 1.00000  A-T: 1.00000  C-G: 1.00000  C-T: 1.00000  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+2. Current log-likelihood: -2772449.909 (after 1.734 wall-clock sec)
+Rate parameters:  A-C: 1.00000  A-G: 1.00000  A-T: 1.00000  C-G: 1.00000  C-T: 1.00000  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+Optimal log-likelihood: -2772160.156
+Parameters optimization took 2 rounds (7.146 sec)
+Best tree printed to test_scripts/test_data/med200x10k.phy.treefile
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+0.621971s Longest distance was 9.000000
+Calculating distance matrix: done in 0.622038 secs using 100.1% CPU
+Distance calculation time: 0.645296 seconds
+Computing ML distances took 0.645494 sec (of wall-clock time) 0.637652 sec (of CPU time)
+WARNING: Some pairwise ML distances are too long (saturated)
+Setting up auxiliary I and S matrices: done in 0.001122 secs using 130.3% CPU
+Constructing RapidNJ tree: done in 0.00247097 secs using 94.5% CPU
+Computing RapidNJ tree took 0.003657 sec (of wall-clock time) 0.003859 sec (of CPU time)
+Computing RapidNJ tree (from in-memory) distance matrix took 0.004 sec.
+Time taken to write distance file: 0.013 seconds 
+Loading tree (from file test_scripts/test_data/med200x10k.phy.bionj) took 0.001 sec.
+Wall-clock time spent creating initial tree was 0.014 seconds
+NOTE: Restoring branch lengths as tree log-likelihood decreases after branch length optimization: -970260.529 -> -2772531.412
+(taxon000:1.6436943000,taxon178:1.5501155000,(taxon046:1.5523415000,((taxon010:1.3393751000,taxon017:1.4708277000):0.6424478300,((taxon089:1.8564242000,(taxon040:1.5495032000,taxon050:1.7120198000):0.3855654000):0.2624813300,((((taxon014:1.5302584000,taxon154:1.7384768000):0.2857770300,taxon163:1.7135267000):0.6560083000,(taxon122:1.6556339000,(taxon183:1.7124029000,taxon093:1.6127187000):0.4107078900):0.5821365700):0.5669890000,((((((((((taxon001:1.5916210000,taxon076:1.6391524000):0.5048754800,(taxon051:1.6533709000,(taxon116:1.6740662000,taxon182:1.5872406000):0.2799678400):0.3443499200):0.8656004700,(((taxon016:1.5195442000,taxon188:1.5046195000):0.4862271500,(taxon056:1.5720215000,taxon074:1.6661837000):0.0774128590):0.5194639000,(taxon026:1.6655143000,taxon180:1.6181458000):0.6730498100):0.4762388800):0.2985237800,(((taxon021:1.8164282000,taxon151:1.5000525000):1.0027043000,((taxon110:1.7729229000,taxon148:1.5282556000):0.1405792700,(taxon118:1.5860510000,taxon131:1.4495316000):0.6063286700):0.7033162100):0.5631703100,(((taxon015:1.6185203000,(taxon070:1.2362888000,taxon198:1.6880558000):0.2400605100):0.4603580500,((taxon186:1.7391396000,taxon145:1.5958302000):0.2255435000,taxon097:1.5361418000):0.5693502400):0.5647078200,(taxon036:1.7653034000,(taxon113:1.7095039000,(taxon132:1.4774942000,taxon197:1.6898754000):0.2301527300):0.3673181500):1.0163883000):0.1881590900):0.1712251300):0.1012297600,(((taxon006:1.4987360000,(taxon164:1.5966339000,(taxon096:1.5386124000,taxon101:1.5383458000):0.4324955900):0.1770340200):0.5665920400,((taxon100:1.5588732000,taxon172:1.7331316000):0.3813082000,taxon112:1.6409200000):0.7198005300):0.5886748400,((((taxon009:1.6123705000,taxon184:1.4523342000):0.4055502700,((taxon029:1.5810044000,taxon073:1.5340874000):0.3299629100,taxon146:1.6589704000):0.1747244300):0.5085813400,((taxon062:1.4070055000,taxon080:1.5369542000):0.2771075400,taxon193:1.5531626000):0.6238949900):0.3994690500,(((taxon011:1.6190284000,taxon069:1.4398791000):0.2510291900,taxon024:1.5001323000):0.7251106500,(taxon038:1.5717016000,(taxon052:1.5290201000,taxon054:1.5661788000):0.2411477600):0.9391826400):0.4277407800):0.3493664300):0.1094668500):0.0749927910,(((((((taxon002:1.2818593000,taxon037:1.6995345000):0.4196396500,(taxon133:1.4591528000,taxon143:1.6238934000):0.2762785600):0.7684618200,((taxon195:1.4879360000,taxon147:1.7281082000):0.3095166700,taxon084:1.5641457000):0.7156831000):0.2362358700,(((taxon194:1.4980333000,taxon136:1.7028868000):0.2059623600,taxon139:1.5248053000):0.6767271800,(taxon155:1.7151240000,(taxon055:1.7993637000,taxon104:1.6056169000):0.1742769500):0.6289471400):0.4966639300):0.3964085300,(((taxon018:1.6668143000,(taxon045:1.5323057000,taxon156:1.6911221000):0.0217427610):0.3762193900,(taxon031:1.6322045000,taxon173:1.7559121000):0.1376602600):0.9897657600,((taxon020:1.5367037000,taxon158:1.6101698000):0.3191196600,((taxon064:1.6217237000,taxon115:1.4430966000):0.3915997700,taxon124:1.6846474000):0.3695216500):0.9005641900):0.3189069900):0.1167141100,(((taxon058:1.6662722000,taxon103:1.3807802000):1.2667854000,((taxon150:1.4375176000,(taxon161:1.6856837000,taxon189:1.4538970000):0.1759809900):0.7020261900,(taxon081:1.4543966000,(taxon067:1.6334834000,(taxon144:1.6906326000,taxon152:1.5629964000):0.1429321200):0.6531034700):0.4168815000):0.1329454800):0.4071990800,((((taxon019:1.6196871000,taxon049:1.6567085000):0.4051179900,((taxon034:1.6651385000,taxon166:1.4868829000):0.2914184900,taxon063:1.5696745000):0.5095545100):0.4670180700,((taxon032:1.6616758000,taxon061:1.5046550000):0.2444654700,taxon098:1.6023709000):0.6790905600):0.2697719600,((taxon123:1.5842354000,taxon181:1.5687299000):0.7589391500,(taxon106:1.5826697000,(taxon071:1.4667614000,taxon114:1.5808423000):0.1411624000):0.8497880700):0.2611139700):0.2697945200):0.1699364600):0.0983691220,((((taxon092:1.7251680000,(taxon078:1.8070323000,taxon192:1.6079009000):0.3660861800):0.7321955000,(((taxon008:1.6487561000,taxon160:1.6197878000):0.2799462700,taxon048:1.5928020000):0.4687162600,(taxon044:1.6788921000,taxon126:1.6314509000):0.5382772700):0.5189659600):0.2783044600,(((taxon022:1.6178062000,taxon075:1.6587799000):0.4051415300,(taxon030:1.6308794000,taxon099:1.4899695000):0.2918540800):0.5103685900,((taxon027:1.6799115000,taxon117:1.4150568000):0.3304423100,taxon134:1.6007365000):0.7986199900):0.5239160700):0.0998445600,((((taxon023:1.7348747000,taxon140:1.3064473000):0.4722884900,taxon047:1.8772923000):0.1612992400,(taxon057:1.6192323000,taxon175:1.6816863000):0.4263768200):0.7991706700,((taxon041:1.5299181000,taxon109:1.7401818000):0.2230425500,taxon130:1.7119458000):0.9118931900):0.2516147500):0.2063220100):0.0556833000):0.0661450250,(((taxon005:1.4989694000,(taxon007:1.6440887000,(taxon121:1.8346940000,taxon169:1.5706390000):0.4298799000):0.1910512400):0.2124285400,(taxon053:1.5177851000,taxon167:1.6622510000):0.6009023200):0.9219983800,((taxon153:1.6231117000,taxon157:1.5790443000):0.4803670900,(taxon171:1.3419621000,taxon079:1.8049080000):0.5594723800):0.9316988000):0.0579277610):0.1319821300,((taxon004:1.8531725000,((taxon066:1.6368178000,taxon127:1.5164815000):0.3045122600,taxon091:1.5785983000):0.3074173900):0.8780521200,((taxon025:1.7660047000,taxon083:1.5430094000):0.2527576700,(taxon187:1.5005335000,taxon176:1.4960064000):0.4623692000):0.9886138400):0.2853922200):0.1189507200,(((((taxon028:1.4506768000,taxon141:1.5738417000):0.3543189200,taxon039:1.7345948000):0.2036908100,(taxon065:1.5695535000,taxon162:1.5905391000):0.2129853500):0.4071123000,(taxon042:1.5811839000,taxon137:1.6276250000):0.8050566300):0.6629724500,((taxon012:1.7902215000,taxon177:1.4776888000):0.4622037400,taxon088:1.6667316000):1.1568853000):0.2043697200):0.2381979700,((((((taxon003:1.6572664000,taxon119:1.6194375000):0.3325715700,taxon168:1.5435095000):0.8805691000,((taxon013:1.6610552000,taxon135:1.6564013000):0.4273286500,(taxon059:1.7149448000,taxon072:1.5457225000):0.3254630000):0.7934665700):0.3019375800,((taxon199:1.5909278000,taxon090:1.4809277000):0.2537413200,taxon142:1.7080514000):1.0906107000):0.2337700100,(((taxon068:1.6466728000,taxon105:1.7306017000):0.3634814600,taxon185:1.6262391000):0.5713255400,(taxon095:1.7950349000,(taxon082:1.4362206000,taxon107:1.6286645000):0.7237905900):0.3638384300):0.7513585100):0.0085826889,((((taxon108:1.7431066000,((taxon060:1.4389288000,taxon179:1.5575726000):0.6051093300,taxon196:1.6324521000):0.0843752030):0.6995664200,((taxon149:1.6955287000,taxon170:1.5065625000):0.1656514300,(taxon094:1.7124146000,taxon165:1.4680201000):0.3469575600):0.9048745000):0.3681414400,((taxon033:1.6545079000,taxon086:1.5838194000):0.1535177200,taxon102:1.4909438000):1.3442658000):0.5089404677,((((taxon191:1.5980865000,taxon077:1.7266287000):0.2029660300,taxon128:1.6019888000):1.0505828000,(((taxon035:1.5754064000,taxon085:1.6202754000):0.3131935000,(taxon043:1.6231750000,taxon190:1.6841904000):0.1528158800):0.6426335000,(taxon120:1.5729052000,taxon174:1.3271347000):0.8241811400):0.5355271100):0.4391237500,((taxon129:1.8188958000,(taxon087:1.7003556000,taxon138:1.7333452000):0.1130859300):0.7853129500,((taxon111:1.6869892000,taxon159:1.5428978000):0.2979417400,taxon125:1.6998343000):0.9284721000):0.3880536600):0.0609859230):0.4077654500):0.2010670300):0.0987462850):0.5933207900):0.3166697000):0.6563509700):0.3520012500);
+new_tree_lh: -2772428.7911378904   tree_lh: -970260.5288594186
+ERROR: phylotree.cpp:2804: virtual double PhyloTree::optimizeAllBranches(int, double, int): Assertion `tree_lh-new_tree_lh < max_delta_lh' failed.
+ERROR: STACK TRACE FOR DEBUGGING:
+ERROR: 1   funcAbort()
+ERROR: 2   ()
+ERROR: 3   ()
+ERROR: 4   gsignal()
+ERROR: 5   abort()
+ERROR: 6   ()
+ERROR: 7   PhyloTree::optimizeAllBranches(int, double, int)
+ERROR: 8   IQTree::optimizeBranches[abi:cxx11](int)
+ERROR: 9   runTreeReconstruction(Params&, IQTree*&)
+ERROR: 10   runPhyloAnalysis(Params&, Checkpoint*, IQTree*&, Alignment*&, bool, ModelCheckpoint*)
+ERROR: 11   runPhyloAnalysis(Params&, Checkpoint*)
+ERROR: 12   main()
+ERROR: 13   ()
+ERROR: 14   __libc_start_main()
+ERROR: 15   _start()
+ERROR: 
+ERROR: *** IQ-TREE CRASHES WITH SIGNAL ABORTED
+ERROR: *** For bug report please send to developers:
+ERROR: ***    Log file: test_scripts/test_data/med200x10k.phy.log
+ERROR: ***    Alignment files (if possible)

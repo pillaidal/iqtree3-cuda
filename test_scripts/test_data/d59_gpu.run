@@ -1,0 +1,169 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Nov  1 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    ceto (AVX2, FMA3, 1007 GB RAM)
+Command: /pool1/home/pillai/iqtree3/build_gpu_dbg/iqtree3 -s d59_gpu.phy -m HKY -nt 1 -redo -seed 42 --kernel-gpu
+Seed:    42 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Mon Nov  2 10:44:49 2026
+Kernel:  AVX+FMA - 1 threads (72 CPU cores detected)
+
+HINT: Use -nt option to specify number of threads because your CPU has 72 cores!
+HINT: -nt AUTO will automatically determine the best number of threads to use.
+
+Reading alignment file d59_gpu.phy ... Phylip format detected
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.0111609 secs using 99.97% CPU
+Alignment has 59 sequences with 6951 columns, 3230 distinct patterns
+1960 parsimony-informative, 946 singleton sites, 4045 constant sites
+            Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.000991106 secs using 99.89% CPU
+   1  Flagellari   45.00%    failed      0.00%
+   2  Elegia       80.66%    failed      1.21%
+   3  Baloskion    81.87%    passed      6.66%
+   4  Joinvillea   35.61%    passed      9.73%
+   5  Anomochloa   19.48%    passed     36.23%
+   6  Streptocha   43.39%    failed      0.82%
+   7  Pharus       32.82%    failed      0.04%
+   8  Eremitis     37.52%    failed      0.62%
+   9  Pariana      41.66%    failed      0.00%
+  10  Aristida     22.70%    failed      0.07%
+  11  Stipagrost   57.88%    failed      0.04%
+  12  Amphipogon   64.16%    failed      0.00%
+  13  Arundo       33.81%    failed      0.31%
+  14  Molinia      16.66%    passed     89.04%
+  15  Phragmites   15.67%    passed     83.81%
+  16  Danthonia    37.29%    failed      0.00%
+  17  Thysanolae   23.06%    failed      0.01%
+  18  Micraira     57.39%    failed      0.00%
+  19  Gynerium     68.35%    failed      0.00%
+  20  Eragrostis   28.96%    failed      0.00%
+  21  Zoysia       65.39%    failed      0.00%
+  22  Pappophoru   63.36%    failed      0.00%
+  23  Spartina     59.93%    failed      0.00%
+  24  Sporobolus   42.86%    failed      0.29%
+  25  Chasmanthi   16.96%    passed     95.72%
+  26  Zeugites     69.73%    failed      0.00%
+  27  Danthoniop   41.65%    failed      0.00%
+  28  Panicum      36.30%    passed     51.55%
+  29  Pennisetum   51.85%    failed      0.00%
+  30  Miscanthus    4.60%    failed      2.18%
+  31  Zea           9.03%    failed      0.00%
+  32  Eriachne     76.59%    failed      0.00%
+  33  Phaenosper   69.70%    failed      0.00%
+  34  Streptogyn   54.86%    failed      0.00%
+  35  Ehrharta     35.75%    passed     72.04%
+  36  Oryza         4.11%    failed      0.70%
+  37  Leersia      41.29%    failed      0.01%
+  38  Pseudosasa   21.65%    passed     81.47%
+  39  Chusquea     13.60%    failed      0.07%
+  40  Guaduella    70.49%    failed      0.00%
+  41  Puelia       71.50%    failed      0.00%
+  42  Lithachne    24.07%    passed     47.14%
+  43  Olyra        42.83%    passed     21.72%
+  44  Buergersio   52.77%    failed      0.00%
+  45  Brachyelyt   59.57%    failed      0.00%
+  46  Lygeum       54.94%    failed      0.00%
+  47  Nardus       36.86%    passed     32.66%
+  48  Anisopogon   53.11%    failed      0.00%
+  49  Ampelodesm   89.57%    failed      0.00%
+  50  Stipa        43.66%    failed      0.42%
+  51  Nassella     56.93%    failed      0.00%
+  52  Piptatheru   59.37%    failed      0.00%
+  53  Brachypodi   56.61%    failed      0.00%
+  54  Melica       43.75%    failed      0.00%
+  55  Glyceria     48.67%    failed      0.00%
+  56  Diarrhena    42.02%    failed      0.42%
+  57  Avena        16.69%    passed     93.21%
+  58  Bromus       51.11%    failed      0.00%
+  59  Triticum     12.98%    failed      2.10%
+WARNING: 25 sequences contain more than 50% gaps/ambiguity
+****  TOTAL        44.25%  46 sequences failed composition chi2 test (p-value<5%; df=3)
+Checking for duplicate sequences: done in 0.00109005 secs using 100% CPU
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.023 seconds
+
+NOTE: 6 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -60888.374
+2. Current log-likelihood: -58509.385
+3. Current log-likelihood: -58506.848
+Optimal log-likelihood: -58506.848
+Rate parameters:  A-C: 1.00000  A-G: 2.46287  A-T: 1.00000  C-G: 1.00000  C-T: 2.46287  G-T: 1.00000
+Base frequencies:  A: 0.279  C: 0.219  G: 0.223  T: 0.278
+Parameters optimization took 3 rounds (0.185 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.0187051 secs using 99.68% CPU
+Computing ML distances took 0.019942 sec (of wall-clock time) 0.019854 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.000138998 secs using 100% CPU
+Constructing RapidNJ tree: done in 0.000313997 secs using 99.68% CPU
+Computing RapidNJ tree took 0.000509 sec (of wall-clock time) 0.000509 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -63374.253
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 2.945 second
+Computing log-likelihood of 98 initial trees ... 2.728 seconds
+Current best score: -58506.848
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -58499.643
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 3: -58494.210
+Iteration 10 / LogL: -58495.126 / Time: 0h:0m:8s
+Iteration 20 / LogL: -58506.452 / Time: 0h:0m:10s
+Finish initializing candidate tree set (17)
+Current best tree score: -58494.210 / CPU time: 10.330
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -58494.768 / Time: 0h:0m:14s (0h:0m:36s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 32: -58493.261
+Iteration 40 / LogL: -58495.507 / Time: 0h:0m:18s (0h:0m:42s left)
+Iteration 50 / LogL: -58499.159 / Time: 0h:0m:21s (0h:0m:36s left)
+Iteration 60 / LogL: -58495.671 / Time: 0h:0m:25s (0h:0m:31s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 62: -58491.110
+Iteration 70 / LogL: -58496.392 / Time: 0h:0m:29s (0h:0m:39s left)
+Iteration 80 / LogL: -58491.300 / Time: 0h:0m:33s (0h:0m:34s left)
+Iteration 90 / LogL: -58495.629 / Time: 0h:0m:36s (0h:0m:29s left)
+Iteration 100 / LogL: -58492.895 / Time: 0h:0m:40s (0h:0m:25s left)
+Iteration 110 / LogL: -58491.858 / Time: 0h:0m:43s (0h:0m:20s left)
+Iteration 120 / LogL: -58492.760 / Time: 0h:0m:47s (0h:0m:16s left)
+Iteration 130 / LogL: -58491.169 / Time: 0h:0m:51s (0h:0m:12s left)
+Iteration 140 / LogL: -58492.653 / Time: 0h:0m:55s (0h:0m:8s left)
+Iteration 150 / LogL: -58493.970 / Time: 0h:0m:58s (0h:0m:4s left)
+Iteration 160 / LogL: -58496.131 / Time: 0h:1m:2s (0h:0m:0s left)
+TREE SEARCH COMPLETED AFTER 163 ITERATIONS / Time: 0h:1m:3s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -58491.110
+Optimal log-likelihood: -58491.110
+Rate parameters:  A-C: 1.00000  A-G: 2.46150  A-T: 1.00000  C-G: 1.00000  C-T: 2.46150  G-T: 1.00000
+Base frequencies:  A: 0.279  C: 0.219  G: 0.223  T: 0.278
+Parameters optimization took 1 rounds (0.043 sec)
+BEST SCORE FOUND : -58491.110
+Total tree length: 2.079
+
+Total number of iterations: 163
+CPU time used for tree search: 62.969 sec (0h:1m:2s)
+Wall-clock time used for tree search: 62.969 sec (0h:1m:2s)
+Total CPU time used: 63.572 sec (0h:1m:3s)
+Total wall-clock time used: 63.429 sec (0h:1m:3s)
+
+Analysis results written to: 
+  IQ-TREE report:                d59_gpu.phy.iqtree
+  Maximum-likelihood tree:       d59_gpu.phy.treefile
+  Likelihood distances:          d59_gpu.phy.mldist
+  Screen log file:               d59_gpu.phy.log
+
+Date and Time: Mon Nov  2 10:45:52 2026

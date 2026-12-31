@@ -1,0 +1,92 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Nov  3 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    ceto (AVX2, FMA3, 1007 GB RAM)
+Command: /pool1/home/pillai/iqtree3/build_gpu_avx/iqtree3 -s test_data/d59_8.phy -m HKY+G4 -e 1 -i 0 -ninit 1 --seed 100 -nt 1 --kernel-gpu
+Seed:    100 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Wed Nov  4 23:03:02 2026
+Kernel:  AVX+FMA - 1 threads (72 CPU cores detected)
+
+HINT: Use -nt option to specify number of threads because your CPU has 72 cores!
+HINT: -nt AUTO will automatically determine the best number of threads to use.
+
+Reading alignment file test_data/d59_8.phy ... Phylip format detected
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.0177729 secs using 54.14% CPU
+Alignment has 59 sequences with 6951 columns, 3230 distinct patterns
+1960 parsimony-informative, 946 singleton sites, 4045 constant sites
+            Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.00149393 secs using 99.8% CPU
+   1  Flagellari   45.00%    failed      0.00%
+   2  Elegia       80.66%    failed      1.21%
+   3  Baloskion    81.87%    passed      6.66%
+   4  Joinvillea   35.61%    passed      9.73%
+   5  Anomochloa   19.48%    passed     36.23%
+   6  Streptocha   43.39%    failed      0.82%
+   7  Pharus       32.82%    failed      0.04%
+   8  Eremitis     37.52%    failed      0.62%
+   9  Pariana      41.66%    failed      0.00%
+  10  Aristida     22.70%    failed      0.07%
+  11  Stipagrost   57.88%    failed      0.04%
+  12  Amphipogon   64.16%    failed      0.00%
+  13  Arundo       33.81%    failed      0.31%
+  14  Molinia      16.66%    passed     89.04%
+  15  Phragmites   15.67%    passed     83.81%
+  16  Danthonia    37.29%    failed      0.00%
+  17  Thysanolae   23.06%    failed      0.01%
+  18  Micraira     57.39%    failed      0.00%
+  19  Gynerium     68.35%    failed      0.00%
+  20  Eragrostis   28.96%    failed      0.00%
+  21  Zoysia       65.39%    failed      0.00%
+  22  Pappophoru   63.36%    failed      0.00%
+  23  Spartina     59.93%    failed      0.00%
+  24  Sporobolus   42.86%    failed      0.29%
+  25  Chasmanthi   16.96%    passed     95.72%
+  26  Zeugites     69.73%    failed      0.00%
+  27  Danthoniop   41.65%    failed      0.00%
+  28  Panicum      36.30%    passed     51.55%
+  29  Pennisetum   51.85%    failed      0.00%
+  30  Miscanthus    4.60%    failed      2.18%
+  31  Zea           9.03%    failed      0.00%
+  32  Eriachne     76.59%    failed      0.00%
+  33  Phaenosper   69.70%    failed      0.00%
+  34  Streptogyn   54.86%    failed      0.00%
+  35  Ehrharta     35.75%    passed     72.04%
+  36  Oryza         4.11%    failed      0.70%
+  37  Leersia      41.29%    failed      0.01%
+  38  Pseudosasa   21.65%    passed     81.47%
+  39  Chusquea     13.60%    failed      0.07%
+  40  Guaduella    70.49%    failed      0.00%
+  41  Puelia       71.50%    failed      0.00%
+  42  Lithachne    24.07%    passed     47.14%
+  43  Olyra        42.83%    passed     21.72%
+  44  Buergersio   52.77%    failed      0.00%
+  45  Brachyelyt   59.57%    failed      0.00%
+  46  Lygeum       54.94%    failed      0.00%
+  47  Nardus       36.86%    passed     32.66%
+  48  Anisopogon   53.11%    failed      0.00%
+  49  Ampelodesm   89.57%    failed      0.00%
+  50  Stipa        43.66%    failed      0.42%
+  51  Nassella     56.93%    failed      0.00%
+  52  Piptatheru   59.37%    failed      0.00%
+  53  Brachypodi   56.61%    failed      0.00%
+  54  Melica       43.75%    failed      0.00%
+  55  Glyceria     48.67%    failed      0.00%
+  56  Diarrhena    42.02%    failed      0.42%
+  57  Avena        16.69%    passed     93.21%
+  58  Bromus       51.11%    failed      0.00%
+  59  Triticum     12.98%    failed      2.10%
+WARNING: 25 sequences contain more than 50% gaps/ambiguity
+****  TOTAL        44.25%  46 sequences failed composition chi2 test (p-value<5%; df=3)
+Checking for duplicate sequences: done in 0.00145602 secs
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.021 seconds
+
+NOTE: 24 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -62689.833
+Rate parameters:  A-C: 1.00000  A-G: 1.00000  A-T: 1.00000  C-G: 1.00000  C-T: 1.00000  G-T: 1.00000
+Base frequencies:  A: 0.279  C: 0.219  G: 0.223  T: 0.278
+Gamma shape alpha: 1.000

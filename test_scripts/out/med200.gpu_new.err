@@ -1,0 +1,88 @@
+[GPUDBG-TIP] #1 orig_dad_id=13 isLeaf=1 tip_computed=1 siteSpecific=0 nptn=10000 size=10000 max=10000 ns=4
+[GPUDBG-TIP]   tip_partial_lh[0..7] = 0 0 -0.433219 0.250358 0.379229 0.150586 0.144239 0.249592
+[GPUDBG-TIP]   nonzero in block 75 / 40000
+[GPUDBG] gate #1 entered: gpu_safe=1 orig_dad_isLeaf=1 asc=0 unobs=0 robustkeep<1=0 robustmed=0 eig=1 nstates=4 ncat=1
+[GPUDBG] fill done #1 is_tip=1 orig_nptn=10000 max_orig_nptn=10000 ncat_mix=1
+[GPUDBG] alloc: eval_elems=40000 B_elems=40000 C_elems=40000 scale_bytes=20000 is_tip=1
+[GPUDBG] HPEEK ptn0 eval=-1.333335e+00 -1.333335e+00 -1.333335e+00 -1.036699e-16  B=0.000000e+00 0.000000e+00  C=-4.457657e-46 -1.948135e-48  invar=0.000000e+00 0.000000e+00  catlen=7.552181e-01 catprop=1.000000e+00
+[GPUDBG] DREAD h_lh[0..3]=-inf -inf -inf -inf  sd0..2=1 1 1
+[GPUDBG] FREQ pfn=[1.000000e+00 1.000000e+00 1.000000e+00 1.000000e+00] tree_lh=nan ninf=10000 firstinf=0 nfinite=0
+[GPUDBG] WRBACK pattern_lh_out=0x56505e0845a0 ninf=9020 first=0 val@2009=-inf
+[GPUDBG] host call #1 is_tip=1 nstates=4 ncat=1 ncat_mix=1 orig_nptn=10000 max_orig_nptn=10000 tree_lh=nan
+[GPUDBG] DIFFBR branch#1 is_tip=1 gpu=nan cpu=-7097827.128935 diff=nan
+[GPUDBG] RAWDUMP branch#1 is_tip=1 VS=4 NS=4 BL=4 ncat_mix=1  raw arrays: eval=0x56505e014c60 B=0x7f872ebb4940 C=0x7f872db86b40
+  eval raw[0..15]: -1.333335e+00 -1.333335e+00 -1.333335e+00 -1.036699e-16 -1.164017e-214 6.373447e-322 4.688824e-310 5.286502e-322 4.688840e-310 3.952525e-323 7.261233e-43 3.625681e-289 0.000000e+00 4.688838e-310 4.688838e-310 4.688838e-310
+  B raw[0..15]: 0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00
+  Ccat0 raw[0..15]: -4.457657e-46 -1.948135e-48 2.176760e-46 -4.831821e-47 8.464499e-46 1.601899e-48 -1.278704e-45 2.745006e-46 -1.324947e-45 -1.375307e-49 -1.827129e-44 1.851726e-46 3.353749e-45 3.318465e-48 1.693492e-44 4.998086e-46
+  (lane layout assumption: array[group][state][lane] -> idx = p*NS + x*VS + (p%VS); C per-cat = p*BL + c*NS + x*VS + (p%VS))
+  CPU VectorClass per state-row (eval):
+    state 0: lane0=-1.333335e+00 lane1=-1.333335e+00 lane2=-1.333335e+00 lane3=-1.036699e-16
+    state 1: lane0=-1.164017e-214 lane1=6.373447e-322 lane2=4.688824e-310 lane3=5.286502e-322
+    state 2: lane0=4.688840e-310 lane1=3.952525e-323 lane2=7.261233e-43 lane3=3.625681e-289
+    state 3: lane0=0.000000e+00 lane1=4.688838e-310 lane2=4.688838e-310 lane3=4.688838e-310
+  GPU per-pattern scalar readNstatesBase (eval):
+    ptn 0: -1.333335e+00(raw@0) -1.164017e-214(raw@4) 4.688840e-310(raw@8) 0.000000e+00(raw@12)
+    ptn 1: 6.373447e-322(raw@5) 3.952525e-323(raw@9) 4.688838e-310(raw@13) 1.101082e-226(raw@17)
+    ptn 2: 7.261233e-43(raw@10) 4.688838e-310(raw@14) 0.000000e+00(raw@18) 4.688824e-310(raw@22)
+    ptn 3: 4.688838e-310(raw@15) 0.000000e+00(raw@19) 4.688840e-310(raw@23) 6.365490e-289(raw@27)
+  scale_dad raw[0..4] (per-pattern contiguous, ncat_mix each): 1 1 1 1
+  ptn[0] gpu=-inf cpu=-7.097827e+02 invar=0.000000e+00 freq=1.000000e+00
+  ptn[1] gpu=-inf cpu=-7.097827e+02 invar=0.000000e+00 freq=1.000000e+00
+  ptn[2] gpu=-inf cpu=-7.097827e+02 invar=0.000000e+00 freq=1.000000e+00
+  ptn[3] gpu=-inf cpu=-7.097827e+02 invar=0.000000e+00 freq=1.000000e+00
+  ptn[4] gpu=-inf cpu=-7.097827e+02 invar=0.000000e+00 freq=1.000000e+00
+  ptn[5] gpu=nan cpu=-7.097827e+02 invar=0.000000e+00 freq=1.000000e+00
+  WORST ptn[0] gpu=-inf cpu=-7.097827e+02 invar=0.000000e+00 freq=1.000000e+00
+[GPUDBG] branch#1 SNAPSHOT _pattern_lh=0x56505e0845a0 ninf=0 firstinf=0 min=-709.782713 max=-709.782713
+[GPUDBG] branch #1 is_tip=1 gpu=nan cpu=-7097827.128935 diff=nan absdiff=nan
+[GPUDBG] CPU _pattern_lh[0]=-709.782713 (GPU had -inf)
+[GPUDBG] CPU B(tip_lh[0..3])=0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00 
+[GPUDBG-TIP] #2 orig_dad_id=358 isLeaf=0 tip_computed=1 siteSpecific=0 nptn=10000 size=10000 max=10000 ns=4
+[GPUDBG-TIP]   tip_partial_lh[0..7] = 0 0 -0.433219 0.250358 0.379229 0.150586 0.144239 0.249592
+[GPUDBG-TIP]   nonzero in block 75 / 40000
+[GPUDBG] gate #2 entered: gpu_safe=0 orig_dad_isLeaf=0 asc=0 unobs=0 robustkeep<1=0 robustmed=0 eig=1 nstates=4 ncat=1
+[GPUDBG-TIP] #3 orig_dad_id=154 isLeaf=1 tip_computed=1 siteSpecific=0 nptn=10000 size=10000 max=10000 ns=4
+[GPUDBG-TIP]   tip_partial_lh[0..7] = 0 0 -0.433219 0.250358 0.379229 0.150586 0.144239 0.249592
+[GPUDBG-TIP]   nonzero in block 39519 / 40000
+[GPUDBG] gate #3 entered: gpu_safe=1 orig_dad_isLeaf=1 asc=0 unobs=0 robustkeep<1=0 robustmed=0 eig=1 nstates=4 ncat=1
+[GPUDBG] fill done #2 is_tip=1 orig_nptn=10000 max_orig_nptn=10000 ncat_mix=1
+[GPUDBG] alloc: eval_elems=40000 B_elems=40000 C_elems=40000 scale_bytes=20000 is_tip=1
+ERROR: STACK TRACE FOR DEBUGGING:
+ERROR: 1   funcAbort()
+ERROR: 2   ()
+ERROR: 3   ()
+ERROR: 4   ()
+ERROR: 5   ()
+ERROR: 6   ()
+ERROR: 7   ()
+ERROR: 8   ()
+ERROR: 9   ()
+ERROR: 10   ()
+ERROR: 11   cuMemcpyHtoD_v2()
+ERROR: 12   ()
+ERROR: 13   ()
+ERROR: 14   ()
+ERROR: 15   iqtree_gpu_branch_likelihood(bool, double const*, double const*, double const*, unsigned short const*, unsigned short const*, double const*, double const*, double const*, double const*, double const*, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long, bool, double*, double*, double*)
+ERROR: 16   PhyloTree::computeLikelihoodBranchGPU(PhyloNeighbor*, PhyloNode*, bool)
+ERROR: 17   PhyloTree::computeLikelihood(double*, bool)
+ERROR: 18   ModelMarkov::targetFunk(double*)
+ERROR: 19   Optimization::derivativeFunk(double*, double*)
+ERROR: 20   Optimization::dfpmin(double*, int, double*, double*, double, int*, double*, double*)
+ERROR: 21   Optimization::minimizeMultiDimen(double*, int, double*, double*, bool*, double, double*)
+ERROR: 22   ModelMarkov::optimizeParameters(double)
+ERROR: 23   ModelFactory::optimizeParametersOnly(int, double, double)
+ERROR: 24   ModelFactory::optimizeParameters(int, bool, double, double)
+ERROR: 25   IQTree::optimizeModelParameters[abi:cxx11](bool, double)
+ERROR: 26   IQTree::ensureModelParametersAreSet[abi:cxx11](double)
+ERROR: 27   runTreeReconstruction(Params&, IQTree*&)
+ERROR: 28   runPhyloAnalysis(Params&, Checkpoint*, IQTree*&, Alignment*&, bool, ModelCheckpoint*)
+ERROR: 29   runPhyloAnalysis(Params&, Checkpoint*)
+ERROR: 30   main()
+ERROR: 31   ()
+ERROR: 32   __libc_start_main()
+ERROR: 33   _start()
+ERROR: 
+ERROR: *** IQ-TREE CRASHES WITH SIGNAL SEGMENTATION FAULT
+ERROR: *** For bug report please send to developers:
+ERROR: ***    Log file: test_scripts/test_data/med200x10k.phy.log
+ERROR: ***    Alignment files (if possible)

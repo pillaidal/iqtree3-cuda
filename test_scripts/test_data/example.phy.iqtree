@@ -1,0 +1,199 @@
+IQ-TREE 3.1.4 built Nov  6 2026
+
+Input file name: test_scripts/test_data/example.phy
+Type of analysis: tree reconstruction
+Random seed number: 591816
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 44 sequences with 384 nucleotide sites
+Number of constant sites: 40 (= 10.4167% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 40 (= 10.4167% of all sites)
+Number of parsimony informative sites: 322
+Number of distinct site patterns: 355
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: GTR+F+G4
+
+Rate parameter R:
+
+  A-C: 1.4758
+  A-G: 2.3967
+  A-T: 1.7397
+  C-G: 1.9722
+  C-T: 2.8196
+  G-T: 1.0000
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.2487
+  pi(C) = 0.2617
+  pi(G) = 0.251
+  pi(T) = 0.2386
+
+Rate matrix Q:
+
+  A   -0.9819    0.2703     0.421    0.2906
+  C    0.2569    -1.074    0.3465     0.471
+  G    0.4171    0.3612   -0.9454     0.167
+  T    0.3028    0.5164    0.1757   -0.9949
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.9219
+
+ Category  Relative_rate  Proportion
+  1         0.1211         0.25
+  2         0.452          0.25
+  3         0.9858         0.25
+  4         2.441          0.25
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -11242.1413 (s.e. 334.5666)
+Unconstrained log-likelihood (without tree): -2211.1099
+Number of free parameters (#branches + #model parameters): 94
+Akaike information criterion (AIC) score: 22672.2826
+Corrected Akaike information criterion (AICc) score: 22734.0819
+Bayesian information criterion (BIC) score: 23043.6430
+
+Total tree length (sum of branch lengths): 12.6284
+Sum of internal branch lengths: 4.8406 (38.3309% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0026) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'FL-1-103' is drawn at root
+
++------FL-1-103
+|
++---OSH-1-103
+|
+|  +---CEU-1-103
++--|
+   |                      +----TH-1-103
+   |                   +--|
+   |                   |  |  +--SI-1-103
+   |                   |  +--|
+   |                   |     +----LU-1-103
+   |                +--|
+   |                |  +-----CAa1-103
+   |  +-------------|
+   |  |             |  +--CAb1-103
+   |  |             +--|
+   |  |                +-------SU-1-103
+   +--|
+      |                                                    +--RP-56-175
+      |                                                 +--|
+      |                                                 |  +---A-14-133
+      |                                              +--|
+      |                                              |  +--YBN-56-175
+      |                                           +--|
+      |                                           |  |     +---BR-60-179
+      |                                           |  |  +--|
+      |                                           |  |  |  +---HI-60-179
+      |                                           |  +**|
+      |                                           |     |     +--CPL-58-177
+      |                                           |     |  +--|
+      |                                           |     |  |  +--LTU-59-178
+      |                                           |     +--|
+      |                                           |        +--TSP-58-177
+      |                                        +--|
+      |                                        |  |     +----PR-57-176
+      |                                        |  |  +--|
+      |                                        |  |  |  +--SCR-58-177
+      |                                        |  +--|
+      |                                        |     +---SA-60-179
+      |                                     +--|
+      |                                     |  |  +---AN-56-175
+      |                                     |  +--|
+      |                                     |     +--ANA-56-175
+      |                                  +--|
+      |                                  |  +--PY-61-180
+      |                               +--|
+      |                               |  |    +--TH-52-170
+      |                               |  +----|
+      |                               |       +--LA-68-186
+      |                            +--|
+      |                            |  +--MGI-58-176
+      |                         +--|
+      |                         |  |  +--EAT-48-166
+      |                         |  +--|
+      |                         |     +--YSA-46-164
+      |                 +-------|
+      |                 |       +--ZE-48-166
+      |              +--|
+      |              |  |     +---GR-854-978
+      |              |  |  +--|
+      |              |  |  |  |          +---OE-36-161
+      |              |  |  |  |  +-------|
+      |              |  |  |  |  |       +----EME-43-168
+      |              |  |  |  +--|
+      |              |  |  |     +--LRE-46-171
+      |              |  +--|
+      |              |     +--MO-29-154
+      |           +--|
+      |           |  |          +---P6-2-107
+      |           |  +----------|
+      |           |             |  +--HO-1-106
+      |           |             +--|
+      |           |                |     +--SP-1-106
+      |           |                +-----|
+      |           |                      +---------------------PA-1-105
+      +-----------|
+                  |           +--------NE-2-109
+                  |       +---|
+                  |       |   +------IFE-2-109
+                  |    +--|
+                  |    |  |     +--HS-9-115
+                  |    |  |  +--|
+                  |    |  |  |  +-------IFE-8-115
+                  |    |  +--|
+                  |    |     +--RVI-7-114
+                  +----|
+                       +--------RVI-5-112
+
+Tree in newick format:
+
+(FL-1-103:0.2820717387,OSH-1-103:0.1683509796,(CEU-1-103:0.1724903511,((((TH-1-103:0.2214545286,(SI-1-103:0.1442970423,LU-1-103:0.2069645771):0.0544790450):0.0443187795,CAa1-103:0.2548838650):0.0793617115,(CAb1-103:0.1283068643,SU-1-103:0.3097053416):0.1206301978):0.5465653307,(((((((((((((RP-56-175:0.0968004330,A-14-133:0.1634196751):0.0857544771,YBN-56-175:0.0679183222):0.0455733537,((BR-60-179:0.1522012932,HI-60-179:0.1828862393):0.0287595813,((CPL-58-177:0.0887587649,LTU-59-178:0.0503369707):0.0408320423,TSP-58-177:0.0656285945):0.1013820216):0.0000026316):0.0413903590,((PR-57-176:0.2028026941,SCR-58-177:0.1028934393):0.0763777835,SA-60-179:0.1561880774):0.0309037543):0.0234296183,(AN-56-175:0.1534477246,ANA-56-175:0.1428357858):0.0591202301):0.0423369289,PY-61-180:0.0546959756):0.0599702368,(TH-52-170:0.1208101701,LA-68-186:0.1067510926):0.2182026033):0.1089471179,MGI-58-176:0.0832056447):0.0533677401,(EAT-48-166:0.1320366097,YSA-46-164:0.1042108709):0.0451316872):0.0291810101,ZE-48-166:0.1215047160):0.3022271236,((GR-854-978:0.1790138881,((OE-36-161:0.1718185672,EME-43-168:0.1874034525):0.3252865326,LRE-46-171:0.0925370700):0.0566006582):0.0212893129,MO-29-154:0.1341659923):0.0619174263):0.1170778272,(P6-2-107:0.1641859679,(HO-1-106:0.1185365493,(SP-1-106:0.1248366331,PA-1-105:0.8426565205):0.2310370294):0.1257606239):0.4134690837):0.0847854772,(((NE-2-109:0.3745973740,IFE-2-109:0.2792598013):0.1589315881,((HS-9-115:0.1146142844,IFE-8-115:0.3062941144):0.0055662601,RVI-7-114:0.1036638883):0.1355451140):0.1014700296,RVI-5-112:0.3563607970):0.2136267202):0.4843158002):0.0233443787):0.0422981223);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t test_scripts/test_data/example.phy.treefile -m "GTR{1.47583,2.39666,1.73966,1.97221,2.81961}+F{0.248672,0.261687,0.250996,0.238645}+G4{0.921941}" --length 384
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s test_scripts/test_data/example.phy --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s test_scripts/test_data/example.phy --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Nov  7 11:25:14 2026
+Total CPU time used: 6.54591 seconds (0h:0m:6s)
+Total wall-clock time used: 1.17583 seconds (0h:0m:1s)
+

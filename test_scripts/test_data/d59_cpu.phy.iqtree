@@ -1,0 +1,226 @@
+IQ-TREE 3.1.4 built Nov  6 2026
+
+Input file name: test_scripts/test_data/d59_cpu.phy
+Type of analysis: tree reconstruction
+Random seed number: 42
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 59 sequences with 6951 nucleotide sites
+Number of constant sites: 4045 (= 58.1931% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 4045 (= 58.1931% of all sites)
+Number of parsimony informative sites: 1960
+Number of distinct site patterns: 3230
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: GTR+F+G4
+
+Rate parameter R:
+
+  A-C: 2.7868
+  A-G: 3.4426
+  A-T: 0.5248
+  C-G: 1.4396
+  C-T: 3.9330
+  G-T: 1.0000
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.2793
+  pi(C) = 0.219
+  pi(G) = 0.2233
+  pi(T) = 0.2785
+
+Rate matrix Q:
+
+  A   -0.9551    0.3822    0.4814   0.09154
+  C    0.4875    -1.375    0.2013     0.686
+  G    0.6023    0.1974   -0.9741    0.1744
+  T   0.09181    0.5394    0.1398    -0.771
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.3398
+
+ Category  Relative_rate  Proportion
+  1         0.009075       0.25
+  2         0.1356         0.25
+  3         0.657          0.25
+  4         3.198          0.25
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -53900.8052 (s.e. 765.2169)
+Unconstrained log-likelihood (without tree): -47126.2706
+Number of free parameters (#branches + #model parameters): 124
+Akaike information criterion (AIC) score: 108049.6104
+Corrected Akaike information criterion (AICc) score: 108054.1518
+Bayesian information criterion (BIC) score: 108898.5938
+
+Total tree length (sum of branch lengths): 2.7943
+Sum of internal branch lengths: 0.8999 (32.2049% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Flagellari' is drawn at root
+
++-----------Flagellari
+|
+|           +----Elegia
++-----------|
+|           +-----------Baloskion
+|
+|            +-----Joinvillea
++------------|
+             |             +------------Anomochloa
+             |          +--|
+             |          |  +-----Streptocha
+             +----------|
+                        |  +---------Pharus
+                        +--|
+                           |                             +--Eremitis
+                           |                       +-----|
+                           |                       |     +--Pariana
+                           |                    +--|
+                           |                    |  |   +--------Lithachne
+                           |                    |  +---|
+                           |                    |      +--Olyra
+                           |                 +--|
+                           |                 |  +--Buergersio
+                           |              +--|
+                           |              |  |  +--Pseudosasa
+                           |              |  +--|
+                           |              |     +-----Chusquea
+                           |           +--|
+                           |           |  |  +---Streptogyn
+                           |           |  +--|
+                           |           |     |  +---------Ehrharta
+                           |           |     +--|
+                           |           |        |     +---Oryza
+                           |           |        +-----|
+                           |           |              +--Leersia
+                           |        +--|
+                           |        |  |           +---Phaenosper
+                           |        |  |        +--|
+                           |        |  |        |  +----Anisopogon
+                           |        |  |     +--|
+                           |        |  |     |  |        +--Ampelodesm
+                           |        |  |     |  |     +--|
+                           |        |  |     |  |     |  |     +--Stipa
+                           |        |  |     |  |     |  |  +--|
+                           |        |  |     |  |     |  |  |  +--Nassella
+                           |        |  |     |  |     |  +--|
+                           |        |  |     |  |     |     +--Piptatheru
+                           |        |  |     |  |  +--|
+                           |        |  |     |  |  |  |   +----Melica
+                           |        |  |     |  |  |  +---|
+                           |        |  |     |  |  |      +------Glyceria
+                           |        |  |     |  +--|
+                           |        |  |     |     |  +---------Brachypodi
+                           |        |  |     |     +--|
+                           |        |  |     |        |  +---Diarrhena
+                           |        |  |     |        +--|
+                           |        |  |     |           |  +---------Avena
+                           |        |  |     |           +--|
+                           |        |  |     |              |   +---Bromus
+                           |        |  |     |              +---|
+                           |        |  |     |                  +--Triticum
+                           |        |  |  +--|
+                           |        |  |  |  |      +------Lygeum
+                           |        |  |  |  +------|
+                           |        |  |  |         +------Nardus
+                           |        |  +--|
+                           |        |     +--------Brachyelyt
+                           |     +--|
+                           |     |  |          +-----Aristida
+                           |     |  |       +--|
+                           |     |  |       |  +----Stipagrost
+                           |     |  |    +--|
+                           |     |  |    |  +----------Eriachne
+                           |     |  +----|
+                           |     |       |           +-------Amphipogon
+                           |     |       |        +--|
+                           |     |       |        |  +--Arundo
+                           |     |       |     +--|
+                           |     |       |     |  |  +--Molinia
+                           |     |       |     |  +--|
+                           |     |       |     |     +--Phragmites
+                           |     |       |  +--|
+                           |     |       |  |  |        +---Thysanolae
+                           |     |       |  |  |     +--|
+                           |     |       |  |  |     |  +-----Zeugites
+                           |     |       |  |  |  +--|
+                           |     |       |  |  |  |  +----Chasmanthi
+                           |     |       |  |  +--|
+                           |     |       |  |     |  +--Gynerium
+                           |     |       |  |     +--|
+                           |     |       |  |        |  +-------Danthoniop
+                           |     |       |  |        +--|
+                           |     |       |  |           |     +-----Panicum
+                           |     |       |  |           |  +--|
+                           |     |       |  |           |  |  +---Pennisetum
+                           |     |       |  |           +--|
+                           |     |       |  |              |  +--Miscanthus
+                           |     |       |  |              +--|
+                           |     |       |  |                 +---Zea
+                           |     |       +--|
+                           |     |          |     +----------Danthonia
+                           |     |          |  +--|
+                           |     |          |  |  |      +---Eragrostis
+                           |     |          |  |  |   +--|
+                           |     |          |  |  |   |  +-----Pappophoru
+                           |     |          |  |  +---|
+                           |     |          |  |      |      +--Zoysia
+                           |     |          |  |      +------|
+                           |     |          |  |             |  +--Spartina
+                           |     |          |  |             +--|
+                           |     |          |  |                +--Sporobolus
+                           |     |          +--|
+                           |     |             +------Micraira
+                           +-----|
+                                 |  +--Guaduella
+                                 +--|
+                                    +--Puelia
+
+Tree in newick format:
+
+(Flagellari:0.0703093209,(Elegia:0.0323707547,Baloskion:0.0703273885):0.0703518516,(Joinvillea:0.0375803538,((Anomochloa:0.0750651109,Streptocha:0.0377389650):0.0175074369,(Pharus:0.0582098107,((((((((Eremitis:0.0139606049,Pariana:0.0141954909):0.0348637918,(Lithachne:0.0524672447,Olyra:0.0126043690):0.0238009354):0.0030329077,Buergersio:0.0207974090):0.0129703799,(Pseudosasa:0.0177893037,Chusquea:0.0369189643):0.0029993709):0.0125338292,(Streptogyn:0.0224984772,(Ehrharta:0.0564456575,(Oryza:0.0267099375,Leersia:0.0197493746):0.0344388660):0.0155721925):0.0027565980):0.0041475066,((((Phaenosper:0.0249667765,Anisopogon:0.0302826098):0.0099269457,(((Ampelodesm:0.0154064473,((Stipa:0.0105295123,Nassella:0.0187225456):0.0070508130,Piptatheru:0.0160040911):0.0055233259):0.0100901538,(Melica:0.0317587717,Glyceria:0.0392662642):0.0253797354):0.0010210701,(Brachypodi:0.0602405190,(Diarrhena:0.0224510431,(Avena:0.0565275605,(Bromus:0.0258348164,Triticum:0.0167530398):0.0230709342):0.0180603012):0.0040936313):0.0065852417):0.0021567815):0.0101045253,(Lygeum:0.0409699977,Nardus:0.0422893265):0.0419222465):0.0086863935,Brachyelyt:0.0518130679):0.0132913783):0.0122825060,(((Aristida:0.0366812674,Stipagrost:0.0316256644):0.0196327580,Eriachne:0.0617437675):0.0067676101,((((Amphipogon:0.0467530912,Arundo:0.0149265252):0.0083830232,(Molinia:0.0159612415,Phragmites:0.0148473080):0.0120272804):0.0042858122,(((Thysanolae:0.0244546288,Zeugites:0.0353270858):0.0025140524,Chasmanthi:0.0309122795):0.0054666259,(Gynerium:0.0141143088,(Danthoniop:0.0454923048,((Panicum:0.0355437596,Pennisetum:0.0258615429):0.0091673158,(Miscanthus:0.0153596879,Zea:0.0232350638):0.0194234414):0.0104265612):0.0111792419):0.0017766046):0.0081601023):0.0032716561,((Danthonia:0.0637682000,((Eragrostis:0.0264381422,Pappophoru:0.0342451213):0.0085107244,(Zoysia:0.0197929161,(Spartina:0.0176479291,Sporobolus:0.0164373188):0.0132507111):0.0405120666):0.0241019424):0.0031206499,Micraira:0.0418435946):0.0031641970):0.0043428254):0.0278662519):0.0118163679,(Guaduella:0.0026481022,Puelia:0.0191887417):0.0180865375):0.0354079550):0.0142387595):0.0618845453):0.0768966922);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t test_scripts/test_data/d59_cpu.phy.treefile -m "GTR{2.78685,3.4426,0.524782,1.43956,3.93295}+F{0.279308,0.218953,0.223257,0.278482}+G4{0.339837}" --length 6951
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s test_scripts/test_data/d59_cpu.phy --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s test_scripts/test_data/d59_cpu.phy --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Nov  6 10:32:01 2026
+Total CPU time used: 206.594 seconds (0h:3m:26s)
+Total wall-clock time used: 53.986 seconds (0h:0m:53s)
+

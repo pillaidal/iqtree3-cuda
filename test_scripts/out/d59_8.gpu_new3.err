@@ -1,0 +1,160 @@
+[GPUDBG-TIP] #1 orig_dad_id=57 isLeaf=1 tip_computed=1 siteSpecific=0 nptn=3230 size=3230 max=3232 ns=4
+[GPUDBG-TIP]   tip_partial_lh[0..7] = -0.448659 0 0 0.279308 0.136307 -0.260437 -0.29087 0.218953
+[GPUDBG-TIP]   nonzero in block 73 / 12928
+[GPUDBG] gate #1 entered: gpu_safe=1 orig_dad_isLeaf=1 asc=0 unobs=0 robustkeep<1=0 robustmed=0 eig=1 nstates=4 ncat=1
+[GPUDBG] fill done #1 is_tip=1 orig_nptn=3230 max_orig_nptn=3232 ncat_mix=1
+[GPUDBG] alloc: eval_elems=12928 eval_h2d=4 B_elems=12928 C_elems=12920 scale_bytes=6460 is_tip=1
+[GPUDBG] HPEEK ptn0 eval=-1.339314e+00 -1.339314e+00 -1.339314e+00 1.785780e-16  B=-5.551115e-17 -5.551115e-17  C=-3.619254e-01 1.398514e-01  invar=0.000000e+00 0.000000e+00  catlen=7.996898e-03 catprop=1.000000e+00
+[GPUDBG] DREAD h_lh[0..3]=-1.275441e+00 -1.278401e+00 -1.499432e+00 -1.518899e+00  sd0..2=0 0 0
+[GPUDBG] FREQ pfn=[5.000000e+00 2.000000e+00 2.000000e+00 2.000000e+00] tree_lh=-6.092731e+04 ninf=0 firstinf=0 nfinite=3230
+[GPUDBG] WRBACK pattern_lh_out=0x56343de571a0 ninf=0 first=0 val@2009=-7.737095e+00
+[GPUDBG] host call #1 is_tip=1 nstates=4 ncat=1 ncat_mix=1 orig_nptn=3230 max_orig_nptn=3232 tree_lh=-60927.314438
+[GPUDBG] DIFFBR branch#1 is_tip=1 gpu=-60927.314438 cpu=-1670569.337370 diff=1609642.022932
+[GPUDBG] RAWDUMP branch#1 is_tip=1 VS=4 NS=4 BL=4 ncat_mix=1  raw arrays: eval=0x56343dd10f20 B=0x56343df451b0 C=0x7f535bb66e40
+  eval raw[0..15]: -1.339314e+00 -1.339314e+00 -1.339314e+00 1.785780e-16 8.192000e+03 7.163952e-322 4.682844e-310 4.682871e-310 9.912055e-03 7.410985e-323 0.000000e+00 -8.997828e+161 -3.423331e+306 0.000000e+00 4.682872e-310 4.682872e-310
+  B raw[0..15]: -5.551115e-17 -5.551115e-17 0.000000e+00 1.000000e+00 -5.551115e-17 -5.551115e-17 0.000000e+00 1.000000e+00 -5.551115e-17 -5.551115e-17 0.000000e+00 1.000000e+00 -5.551115e-17 -5.551115e-17 0.000000e+00 1.000000e+00
+  Ccat0 raw[0..15]: -3.619254e-01 1.398514e-01 1.121178e-01 1.099563e-01 1.630640e-16 -9.494851e-02 3.050386e-01 -2.100901e-01 -2.081668e-16 3.196542e-01 -8.501430e-02 -2.346399e-01 2.793079e-01 2.784822e-01 2.232570e-01 2.189529e-01
+  (lane layout assumption: array[group][state][lane] -> idx = p*NS + x*VS + (p%VS); C per-cat = p*BL + c*NS + x*VS + (p%VS))
+  CPU VectorClass per state-row (eval):
+    state 0: lane0=-1.339314e+00 lane1=-1.339314e+00 lane2=-1.339314e+00 lane3=1.785780e-16
+    state 1: lane0=8.192000e+03 lane1=7.163952e-322 lane2=4.682844e-310 lane3=4.682871e-310
+    state 2: lane0=9.912055e-03 lane1=7.410985e-323 lane2=0.000000e+00 lane3=-8.997828e+161
+    state 3: lane0=-3.423331e+306 lane1=0.000000e+00 lane2=4.682872e-310 lane3=4.682872e-310
+  GPU per-pattern scalar readNstatesBase (eval):
+    ptn 0: -1.339314e+00(raw@0) 8.192000e+03(raw@4) 9.912055e-03(raw@8) -3.423331e+306(raw@12)
+    ptn 1: 7.163952e-322(raw@5) 7.410985e-323(raw@9) 0.000000e+00(raw@13) -1.277338e+294(raw@17)
+    ptn 2: 0.000000e+00(raw@10) 4.682872e-310(raw@14) 0.000000e+00(raw@18) 0.000000e+00(raw@22)
+    ptn 3: 4.682872e-310(raw@15) 0.000000e+00(raw@19) 7.163952e-322(raw@23) 7.410985e-323(raw@27)
+  scale_dad raw[0..4] (per-pattern contiguous, ncat_mix each): 0 0 0 0
+  ptn[0] gpu=-1.275441e+00 cpu=2.809036e+01 invar=0.000000e+00 freq=5.000000e+00
+  ptn[1] gpu=-1.278401e+00 cpu=-1.357565e+00 invar=0.000000e+00 freq=2.000000e+00
+  ptn[2] gpu=-1.499432e+00 cpu=-1.453951e+00 invar=0.000000e+00 freq=2.000000e+00
+  ptn[3] gpu=-1.518899e+00 cpu=-3.746430e+00 invar=0.000000e+00 freq=2.000000e+00
+  ptn[4] gpu=-1.409799e+00 cpu=-2.006751e+00 invar=0.000000e+00 freq=2.000000e+00
+  ptn[5] gpu=-1.412924e+00 cpu=-2.336777e+00 invar=0.000000e+00 freq=2.000000e+00
+  WORST ptn[606] gpu=-1.275441e+00 cpu=-7.097827e+02 invar=0.000000e+00 freq=2.000000e+00
+[GPUDBG] branch#1 SNAPSHOT _pattern_lh=0x56343de571a0 ninf=0 firstinf=0 min=28.090359 max=28.090359
+[GPUDBG] branch #1 is_tip=1 gpu=-60927.314438 cpu=-1670569.337370 diff=1609642.022932 absdiff=1609642.022932
+[GPUDBG] CPU _pattern_lh[0]=28.090359 (GPU had -inf)
+[GPUDBG] CPU B(tip_lh[0..3])=-5.551115e-17 -5.551115e-17 0.000000e+00 1.000000e+00 
+[GPUDBG-TIP] #2 orig_dad_id=87 isLeaf=0 tip_computed=1 siteSpecific=0 nptn=3230 size=3230 max=3232 ns=4
+[GPUDBG-TIP]   tip_partial_lh[0..7] = -0.448659 0 0 0.279308 0.136307 -0.260437 -0.29087 0.218953
+[GPUDBG-TIP]   nonzero in block 73 / 12928
+[GPUDBG] gate #2 entered: gpu_safe=0 orig_dad_isLeaf=0 asc=0 unobs=0 robustkeep<1=0 robustmed=0 eig=1 nstates=4 ncat=1
+[GPUDBG-TIP] #3 orig_dad_id=23 isLeaf=1 tip_computed=1 siteSpecific=0 nptn=3230 size=3230 max=3232 ns=4
+[GPUDBG-TIP]   tip_partial_lh[0..7] = -0.448659 0 0 0.279308 0.136307 -0.260437 -0.29087 0.218953
+[GPUDBG-TIP]   nonzero in block 12493 / 12928
+[GPUDBG] gate #3 entered: gpu_safe=1 orig_dad_isLeaf=1 asc=0 unobs=0 robustkeep<1=0 robustmed=0 eig=1 nstates=4 ncat=1
+[GPUDBG] fill done #2 is_tip=1 orig_nptn=3230 max_orig_nptn=3232 ncat_mix=1
+[GPUDBG] alloc: eval_elems=12928 eval_h2d=4 B_elems=12928 C_elems=12920 scale_bytes=6460 is_tip=1
+[GPUDBG] HPEEK ptn0 eval=-1.339314e+00 -1.339314e+00 -1.339314e+00 1.785780e-16  B=-5.551115e-17 -5.551115e-17  C=-3.594744e-01 1.389043e-01  invar=0.000000e+00 0.000000e+00  catlen=1.315503e-02 catprop=1.000000e+00
+[GPUDBG] DREAD h_lh[0..3]=-1.275441e+00 -1.278401e+00 -1.499432e+00 -1.518899e+00  sd0..2=0 0 0
+[GPUDBG] FREQ pfn=[5.000000e+00 2.000000e+00 2.000000e+00 2.000000e+00] tree_lh=-5.937937e+04 ninf=0 firstinf=0 nfinite=3230
+[GPUDBG] WRBACK pattern_lh_out=0x56343de571a0 ninf=0 first=0 val@2009=-7.920393e+00
+[GPUDBG] host call #2 is_tip=1 nstates=4 ncat=1 ncat_mix=1 orig_nptn=3230 max_orig_nptn=3232 tree_lh=-59379.367056
+[GPUDBG] DIFFBR branch#2 is_tip=1 gpu=-59379.367056 cpu=-660123.107347 diff=600743.740291
+[GPUDBG] RAWDUMP branch#2 is_tip=1 VS=4 NS=4 BL=4 ncat_mix=1  raw arrays: eval=0x56343dd10f20 B=0x56343df451b0 C=0x7f535be117c0
+  eval raw[0..15]: -1.339314e+00 -1.339314e+00 -1.339314e+00 1.785780e-16 8.192000e+03 7.163952e-322 4.682844e-310 4.682871e-310 4.019425e-03 7.410985e-323 0.000000e+00 -8.997828e+161 -3.423331e+306 0.000000e+00 4.682872e-310 4.682872e-310
+  B raw[0..15]: -5.551115e-17 -5.551115e-17 0.000000e+00 1.000000e+00 -5.551115e-17 -5.551115e-17 0.000000e+00 1.000000e+00 -5.551115e-17 -5.551115e-17 0.000000e+00 1.000000e+00 -5.551115e-17 -5.551115e-17 0.000000e+00 1.000000e+00
+  Ccat0 raw[0..15]: -3.594744e-01 1.389043e-01 1.113585e-01 1.092116e-01 1.752071e-16 -9.430549e-02 3.029728e-01 -2.086674e-01 -2.706169e-16 3.174894e-01 -8.443856e-02 -2.330508e-01 2.793079e-01 2.784822e-01 2.232570e-01 2.189529e-01
+  (lane layout assumption: array[group][state][lane] -> idx = p*NS + x*VS + (p%VS); C per-cat = p*BL + c*NS + x*VS + (p%VS))
+  CPU VectorClass per state-row (eval):
+    state 0: lane0=-1.339314e+00 lane1=-1.339314e+00 lane2=-1.339314e+00 lane3=1.785780e-16
+    state 1: lane0=8.192000e+03 lane1=7.163952e-322 lane2=4.682844e-310 lane3=4.682871e-310
+    state 2: lane0=4.019425e-03 lane1=7.410985e-323 lane2=0.000000e+00 lane3=-8.997828e+161
+    state 3: lane0=-3.423331e+306 lane1=0.000000e+00 lane2=4.682872e-310 lane3=4.682872e-310
+  GPU per-pattern scalar readNstatesBase (eval):
+    ptn 0: -1.339314e+00(raw@0) 8.192000e+03(raw@4) 4.019425e-03(raw@8) -3.423331e+306(raw@12)
+    ptn 1: 7.163952e-322(raw@5) 7.410985e-323(raw@9) 0.000000e+00(raw@13) -1.277338e+294(raw@17)
+    ptn 2: 0.000000e+00(raw@10) 4.682872e-310(raw@14) 6.916721e-310(raw@18) 0.000000e+00(raw@22)
+    ptn 3: 4.682872e-310(raw@15) 0.000000e+00(raw@19) 7.163952e-322(raw@23) 7.410985e-323(raw@27)
+  scale_dad raw[0..4] (per-pattern contiguous, ncat_mix each): 0 0 0 0
+  ptn[0] gpu=-1.275441e+00 cpu=7.151493e+01 invar=0.000000e+00 freq=5.000000e+00
+  ptn[1] gpu=-1.278401e+00 cpu=-4.552202e-01 invar=0.000000e+00 freq=2.000000e+00
+  ptn[2] gpu=-1.499432e+00 cpu=1.112322e+00 invar=0.000000e+00 freq=2.000000e+00
+  ptn[3] gpu=-1.518899e+00 cpu=-2.101347e+00 invar=0.000000e+00 freq=2.000000e+00
+  ptn[4] gpu=-1.417308e+00 cpu=-2.169870e+00 invar=0.000000e+00 freq=2.000000e+00
+  ptn[5] gpu=-1.420443e+00 cpu=1.070753e+00 invar=0.000000e+00 freq=2.000000e+00
+  WORST ptn[606] gpu=-1.275441e+00 cpu=-7.097827e+02 invar=0.000000e+00 freq=2.000000e+00
+[GPUDBG] branch#2 SNAPSHOT _pattern_lh=0x56343de571a0 ninf=0 firstinf=0 min=71.514931 max=71.514931
+[GPUDBG] branch #2 is_tip=1 gpu=-59379.367056 cpu=-660123.107347 diff=600743.740291 absdiff=600743.740291
+[GPUDBG] CPU _pattern_lh[0]=71.514931 (GPU had -inf)
+[GPUDBG] CPU B(tip_lh[0..3])=-5.551115e-17 -5.551115e-17 0.000000e+00 1.000000e+00 
+[GPUDBG] gate #4 entered: gpu_safe=1 orig_dad_isLeaf=1 asc=0 unobs=0 robustkeep<1=0 robustmed=0 eig=1 nstates=4 ncat=1
+[GPUDBG] fill done #3 is_tip=1 orig_nptn=3230 max_orig_nptn=3232 ncat_mix=1
+[GPUDBG] alloc: eval_elems=12928 eval_h2d=4 B_elems=12928 C_elems=12920 scale_bytes=6460 is_tip=1
+[GPUDBG] HPEEK ptn0 eval=-1.339337e+00 -1.339337e+00 -1.339270e+00 -4.535582e-17  B=-2.763301e-16 -1.110223e-16  C=2.925962e-01 -1.022793e-12  invar=0.000000e+00 0.000000e+00  catlen=2.162649e-02 catprop=1.000000e+00
+[GPUDBG] DREAD h_lh[0..3]=-1.275441e+00 -1.278401e+00 -1.499432e+00 -1.518899e+00  sd0..2=0 0 0
+[GPUDBG] FREQ pfn=[5.000000e+00 2.000000e+00 2.000000e+00 2.000000e+00] tree_lh=-5.937761e+04 ninf=0 firstinf=0 nfinite=3230
+[GPUDBG] WRBACK pattern_lh_out=0x56343de571a0 ninf=0 first=0 val@2009=-7.920423e+00
+[GPUDBG] host call #3 is_tip=1 nstates=4 ncat=1 ncat_mix=1 orig_nptn=3230 max_orig_nptn=3232 tree_lh=-59377.614587
+[GPUDBG] DIFFBR branch#3 is_tip=1 gpu=-59377.614587 cpu=-1650265.057774 diff=1590887.443187
+  ptn[0] gpu=-1.275441e+00 cpu=1.413144e+02 invar=0.000000e+00 freq=5.000000e+00
+  ptn[1] gpu=-1.278401e+00 cpu=-9.420435e-01 invar=0.000000e+00 freq=2.000000e+00
+  ptn[2] gpu=-1.499432e+00 cpu=-2.166292e+00 invar=0.000000e+00 freq=2.000000e+00
+  ptn[3] gpu=-1.518899e+00 cpu=-3.059285e+00 invar=0.000000e+00 freq=2.000000e+00
+  ptn[4] gpu=-1.417308e+00 cpu=-4.525611e+00 invar=0.000000e+00 freq=2.000000e+00
+  ptn[5] gpu=-1.420443e+00 cpu=-3.398288e+00 invar=0.000000e+00 freq=2.000000e+00
+  WORST ptn[606] gpu=-1.275441e+00 cpu=-7.097827e+02 invar=0.000000e+00 freq=2.000000e+00
+[GPUDBG] branch#3 SNAPSHOT _pattern_lh=0x56343de571a0 ninf=0 firstinf=0 min=141.314371 max=141.314371
+[GPUDBG] branch #3 is_tip=1 gpu=-59377.614587 cpu=-1650265.057774 diff=1590887.443187 absdiff=1590887.443187
+[GPUDBG] CPU _pattern_lh[0]=141.314371 (GPU had -inf)
+[GPUDBG] CPU B(tip_lh[0..3])=-2.763301e-16 -1.110223e-16 1.665335e-16 1.000000e+00 
+[GPUDBG] gate #5 entered: gpu_safe=1 orig_dad_isLeaf=1 asc=0 unobs=0 robustkeep<1=0 robustmed=0 eig=1 nstates=4 ncat=1
+[GPUDBG] HPEEK ptn0 eval=-2.016736e+00 -1.996556e+00 -3.973556e-02 -2.751772e-17  B=-9.628037e-17 -5.551115e-17  C=-2.663876e-01 -2.309351e-16  invar=0.000000e+00 0.000000e+00  catlen=2.162649e-02 catprop=1.000000e+00
+[GPUDBG] DREAD h_lh[0..3]=-1.275441e+00 -1.278401e+00 -1.499432e+00 -1.518899e+00  sd0..2=0 0 0
+[GPUDBG] FREQ pfn=[5.000000e+00 2.000000e+00 2.000000e+00 2.000000e+00] tree_lh=-inf ninf=2 firstinf=873 nfinite=3228
+  h_lh[873..876]=-inf -3.062366e+01 -2.145617e+01  pf=-6.124127e+00 invar=1.000000e+00
+  ptn873 eval=4.583336e-72 1.650750e-47 1.879772e-153 1.439611e-47  B=-3.522476e-01 4.971492e-16 -2.778788e-01 2.793079e-01  C=1.098145e-39 -6.079218e-53 -6.456260e-14 2.516164e-06  sd=0
+  ptn873 BKER=-3.522476e-01 4.971492e-16 -2.778788e-01 2.793079e-01  (Bbase=0x56343df451b0)
+[GPUDBG] DIFFBR branch#4 is_tip=1 gpu=-inf cpu=-1655835.119230 diff=-inf
+  ptn[0] gpu=-1.275441e+00 cpu=1.414243e+02 invar=0.000000e+00 freq=5.000000e+00
+  ptn[1] gpu=-1.278401e+00 cpu=-9.407259e-01 invar=0.000000e+00 freq=2.000000e+00
+  ptn[2] gpu=-1.499432e+00 cpu=-4.922301e+00 invar=0.000000e+00 freq=2.000000e+00
+  ptn[3] gpu=-1.518899e+00 cpu=-3.219800e+00 invar=0.000000e+00 freq=2.000000e+00
+  ptn[4] gpu=-1.401615e+00 cpu=-2.158774e+00 invar=0.000000e+00 freq=2.000000e+00
+  ptn[5] gpu=-1.402270e+00 cpu=-3.865332e+00 invar=0.000000e+00 freq=2.000000e+00
+  WORST ptn[873] gpu=-inf cpu=-1.113084e+02 invar=0.000000e+00 freq=1.000000e+00
+[GPUDBG] HPEEK ptn0 eval=-1.875228e+00 -1.859263e+00 -3.112076e-01 -2.696559e-16  B=1.336932e-16 -5.551115e-17  C=-2.716612e-01 -3.287301e-15  invar=0.000000e+00 0.000000e+00  catlen=2.162649e-02 catprop=1.000000e+00
+[GPUDBG] DREAD h_lh[0..3]=-1.275441e+00 -1.278401e+00 -1.499432e+00 -1.518899e+00  sd0..2=0 0 0
+[GPUDBG] FREQ pfn=[5.000000e+00 2.000000e+00 2.000000e+00 2.000000e+00] tree_lh=-6.064440e+04 ninf=0 firstinf=0 nfinite=3230
+[GPUDBG] DIFFBR branch#5 is_tip=1 gpu=-60644.397308 cpu=-1649943.870864 diff=1589299.473556
+  ptn[0] gpu=-1.275441e+00 cpu=1.427793e+02 invar=0.000000e+00 freq=5.000000e+00
+  ptn[1] gpu=-1.278401e+00 cpu=-9.415060e-01 invar=0.000000e+00 freq=2.000000e+00
+  ptn[2] gpu=-1.499432e+00 cpu=-5.009806e+00 invar=0.000000e+00 freq=2.000000e+00
+  ptn[3] gpu=-1.518899e+00 cpu=-3.185327e+00 invar=0.000000e+00 freq=2.000000e+00
+  ptn[4] gpu=-1.406136e+00 cpu=-2.156366e+00 invar=0.000000e+00 freq=2.000000e+00
+  ptn[5] gpu=-1.407295e+00 cpu=-3.743819e+00 invar=0.000000e+00 freq=2.000000e+00
+  WORST ptn[606] gpu=-1.275441e+00 cpu=-7.097827e+02 invar=0.000000e+00 freq=2.000000e+00
+ERROR: eigendecomposition.cpp:225: void EigenDecomposition::eigensystem_sym(double**, double*, double*, double*, double*, int): Assertion `eval_new[i] <= 0.01' failed.
+ERROR: STACK TRACE FOR DEBUGGING:
+ERROR: 1   funcAbort()
+ERROR: 2   ()
+ERROR: 3   ()
+ERROR: 4   gsignal()
+ERROR: 5   abort()
+ERROR: 6   ()
+ERROR: 7   ()
+ERROR: 8   ModelMarkov::decomposeRateMatrixRev()
+ERROR: 9   ModelMarkov::decomposeRateMatrix()
+ERROR: 10   ModelMarkov::targetFunk(double*)
+ERROR: 11   Optimization::lnsrch(int, double*, double, double*, double*, double*, double*, double, int*, double*, double*)
+ERROR: 12   Optimization::dfpmin(double*, int, double*, double*, double, int*, double*, double*)
+ERROR: 13   Optimization::minimizeMultiDimen(double*, int, double*, double*, bool*, double, double*)
+ERROR: 14   ModelMarkov::optimizeParameters(double)
+ERROR: 15   ModelFactory::optimizeParametersOnly(int, double, double)
+ERROR: 16   ModelFactory::optimizeParameters(int, bool, double, double)
+ERROR: 17   IQTree::optimizeModelParameters[abi:cxx11](bool, double)
+ERROR: 18   IQTree::ensureModelParametersAreSet[abi:cxx11](double)
+ERROR: 19   runTreeReconstruction(Params&, IQTree*&)
+ERROR: 20   runPhyloAnalysis(Params&, Checkpoint*, IQTree*&, Alignment*&, bool, ModelCheckpoint*)
+ERROR: 21   runPhyloAnalysis(Params&, Checkpoint*)
+ERROR: 22   main()
+ERROR: 23   ()
+ERROR: 24   __libc_start_main()
+ERROR: 25   _start()
+ERROR: 
+ERROR: *** IQ-TREE CRASHES WITH SIGNAL ABORTED
+ERROR: *** For bug report please send to developers:
+ERROR: ***    Log file: test_data/d59_8.phy.log
+ERROR: ***    Alignment files (if possible)

@@ -1,0 +1,119 @@
+IQ-TREE 3.1.4 built Nov  6 2026
+
+Input file name: test_scripts/test_data/turtle_aa.fasta
+Type of analysis: tree reconstruction
+Random seed number: 976598
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 16 sequences with 774 amino-acid sites
+Number of constant sites: 513 (= 66.2791% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 513 (= 66.2791% of all sites)
+Number of parsimony informative sites: 111
+Number of distinct site patterns: 462
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.3520
+
+ Category  Relative_rate  Proportion
+  1         0.0104         0.2500
+  2         0.1451         0.2500
+  3         0.6736         0.2500
+  4         3.1709         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -5103.2695 (s.e. 161.0179)
+Unconstrained log-likelihood (without tree): -4540.5962
+Number of free parameters (#branches + #model parameters): 30
+Akaike information criterion (AIC) score: 10266.5390
+Corrected Akaike information criterion (AICc) score: 10269.0424
+Bayesian information criterion (BIC) score: 10406.0862
+
+Total tree length (sum of branch lengths): 0.8603
+Sum of internal branch lengths: 0.1787 (20.7684% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Anolis' is drawn at root
+
++--------------Anolis
+|
+|               +--Gallus
+|            +--|
+|            |  +--Taeniopygia
+|         +--|
+|         |  |         +---caretta
+|         |  |      +--|
+|         |  |      |  +--chelonoidis_nigra
+|         |  |   +--|
+|         |  |   |  +--emys_orbicularis
+|         |  +---|
+|         |      +----phrynops
+|      +--|
+|      |  |   +**alligator
+|      |  +---|
+|      |      +**caiman
+|  +---|
+|  |   |             +-------Homo
+|  |   |          +--|
+|  |   |          |  +--Monodelphis
+|  |   |  +-------|
+|  |   |  |       +-------------------Ornithorhynchus
+|  |   +--|
+|  |      |       +-----------------------------------------Xenopus
+|  |      +-------|
+|  |              +---------------------------------------protopterus
++--|
+|  +--------python
+|
++--podarcis
+
+Tree in newick format:
+
+(Anolis:0.0636321997,(((((Gallus:0.0015557778,Taeniopygia:0.0146918266):0.0161214282,(((caretta:0.0166159639,chelonoidis_nigra:0.0057947518):0.0022422209,emys_orbicularis:0.0036880974):0.0087528298,phrynops:0.0220808097):0.0170558782):0.0045251367,(alligator:0.0000010000,caiman:0.0000010000):0.0175629183):0.0077530142,(((Homo:0.0359994910,Monodelphis:0.0157024566):0.0165324894,Ornithorhynchus:0.0865328271):0.0345978234,(Xenopus:0.1780525437,protopterus:0.1683309776):0.0336135898):0.0128223585):0.0197412603,python:0.0379334870):0.0049091132,podarcis:0.0134397501);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t test_scripts/test_data/turtle_aa.fasta.treefile -m "LG+G4{0.351968}" --length 774
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s test_scripts/test_data/turtle_aa.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s test_scripts/test_data/turtle_aa.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Nov  7 11:22:56 2026
+Total CPU time used: 6.66813 seconds (0h:0m:6s)
+Total wall-clock time used: 7.03318 seconds (0h:0m:7s)
+

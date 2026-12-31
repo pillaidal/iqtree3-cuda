@@ -1,0 +1,445 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Nov  1 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    ceto (AVX2, FMA3, 1007 GB RAM)
+Command: ./build_gpu_try/iqtree3 -s test_scripts/test_data/med200x10k.phy -m HKY -nt 1 -redo -seed 42 -n 20 -v
+Seed:    42 (Using SPRNG - Scalable Parallel Random Number Generator)
+
+64 bit Linear Congruential Generator with Prime Addend
+
+ 	seed = 42, stream_number = 0	parameter = 0
+
+Time:    Mon Nov  2 15:38:08 2026
+Kernel:  AVX+FMA - 1 threads (72 CPU cores detected)
+
+HINT: Use -nt option to specify number of threads because your CPU has 72 cores!
+HINT: -nt AUTO will automatically determine the best number of threads to use.
+
+Reading alignment file test_scripts/test_data/med200x10k.phy ... Phylip format detected
+Duplicate sequence name check took 0.000054 seconds.
+Sequence Type detection took 0.099113 seconds.
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.0376709 secs using 57.3% CPU
+Time to read input file was 0.230582 sec.
+Time to count constant sites was 0.000031 sec.
+Alignment has 200 sequences with 10000 columns, 10000 distinct patterns
+10000 parsimony-informative, 0 singleton sites, 0 constant sites
+Alignment state count time was 0.002242 seconds.
+Empirical state frequencies: 0.2503575000 0.2495920000 0.2504575000 0.2495930000 
+          Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.0121031 secs using 99.9% CPU
+   1  taxon000    0.00%    passed     35.35%
+   2  taxon001    0.00%    passed     35.10%
+   3  taxon002    0.00%    passed     36.10%
+   4  taxon003    0.00%    failed      3.30%
+   5  taxon004    0.00%    passed     84.64%
+   6  taxon005    0.00%    passed     85.07%
+   7  taxon006    0.00%    passed      6.56%
+   8  taxon007    0.00%    passed     53.01%
+   9  taxon008    0.00%    passed     54.22%
+  10  taxon009    0.00%    failed      4.47%
+  11  taxon010    0.00%    passed     87.48%
+  12  taxon011    0.00%    passed     52.76%
+  13  taxon012    0.00%    passed     73.46%
+  14  taxon013    0.00%    passed     81.64%
+  15  taxon014    0.00%    passed     24.99%
+  16  taxon015    0.00%    passed     38.91%
+  17  taxon016    0.00%    passed     61.61%
+  18  taxon017    0.00%    passed     66.06%
+  19  taxon018    0.00%    passed     19.06%
+  20  taxon019    0.00%    passed     20.12%
+  21  taxon020    0.00%    passed     60.29%
+  22  taxon021    0.00%    passed     96.75%
+  23  taxon022    0.00%    passed     39.15%
+  24  taxon023    0.00%    passed     87.80%
+  25  taxon024    0.00%    passed     80.88%
+  26  taxon025    0.00%    passed     27.16%
+  27  taxon026    0.00%    passed     59.24%
+  28  taxon027    0.00%    passed     72.49%
+  29  taxon028    0.00%    passed     13.71%
+  30  taxon029    0.00%    failed      0.35%
+  31  taxon030    0.00%    passed     59.70%
+  32  taxon031    0.00%    passed     46.62%
+  33  taxon032    0.00%    passed     56.98%
+  34  taxon033    0.00%    passed     76.42%
+  35  taxon034    0.00%    passed     58.99%
+  36  taxon035    0.00%    passed     61.74%
+  37  taxon036    0.00%    passed     79.05%
+  38  taxon037    0.00%    failed      0.12%
+  39  taxon038    0.00%    passed     57.60%
+  40  taxon039    0.00%    passed     54.72%
+  41  taxon040    0.00%    passed     97.38%
+  42  taxon041    0.00%    passed      9.09%
+  43  taxon042    0.00%    passed     88.78%
+  44  taxon043    0.00%    failed      1.11%
+  45  taxon044    0.00%    passed     12.63%
+  46  taxon045    0.00%    passed     57.27%
+  47  taxon046    0.00%    passed     86.58%
+  48  taxon047    0.00%    passed      9.99%
+  49  taxon048    0.00%    passed     93.33%
+  50  taxon049    0.00%    passed     11.39%
+  51  taxon050    0.00%    passed     46.00%
+  52  taxon051    0.00%    passed     74.31%
+  53  taxon052    0.00%    passed     95.14%
+  54  taxon053    0.00%    passed     56.25%
+  55  taxon054    0.00%    failed      3.77%
+  56  taxon055    0.00%    passed     76.90%
+  57  taxon056    0.00%    failed      4.02%
+  58  taxon057    0.00%    failed      3.89%
+  59  taxon058    0.00%    passed     33.49%
+  60  taxon059    0.00%    passed     29.45%
+  61  taxon060    0.00%    passed     97.31%
+  62  taxon061    0.00%    passed     39.82%
+  63  taxon062    0.00%    passed     96.63%
+  64  taxon063    0.00%    passed     21.97%
+  65  taxon064    0.00%    passed     66.77%
+  66  taxon065    0.00%    passed     34.44%
+  67  taxon066    0.00%    passed     10.49%
+  68  taxon067    0.00%    passed     54.24%
+  69  taxon068    0.00%    passed     99.34%
+  70  taxon069    0.00%    passed     64.83%
+  71  taxon070    0.00%    failed      0.53%
+  72  taxon071    0.00%    passed     21.54%
+  73  taxon072    0.00%    passed     43.67%
+  74  taxon073    0.00%    passed      9.55%
+  75  taxon074    0.00%    passed     93.75%
+  76  taxon075    0.00%    passed     48.95%
+  77  taxon076    0.00%    passed     12.51%
+  78  taxon077    0.00%    passed     53.68%
+  79  taxon078    0.00%    passed     97.89%
+  80  taxon079    0.00%    passed     48.87%
+  81  taxon080    0.00%    passed     60.66%
+  82  taxon081    0.00%    passed     79.46%
+  83  taxon082    0.00%    passed     83.39%
+  84  taxon083    0.00%    failed      2.46%
+  85  taxon084    0.00%    passed     29.06%
+  86  taxon085    0.00%    passed     18.78%
+  87  taxon086    0.00%    passed     72.34%
+  88  taxon087    0.00%    passed     38.67%
+  89  taxon088    0.00%    passed     58.32%
+  90  taxon089    0.00%    passed     18.91%
+  91  taxon090    0.00%    passed     13.47%
+  92  taxon091    0.00%    passed     34.42%
+  93  taxon092    0.00%    passed     43.06%
+  94  taxon093    0.00%    passed     80.38%
+  95  taxon094    0.00%    passed     53.30%
+  96  taxon095    0.00%    passed     28.32%
+  97  taxon096    0.00%    passed     89.92%
+  98  taxon097    0.00%    passed      5.87%
+  99  taxon098    0.00%    passed     57.38%
+ 100  taxon099    0.00%    passed     97.32%
+ 101  taxon100    0.00%    passed     27.07%
+ 102  taxon101    0.00%    passed      8.17%
+ 103  taxon102    0.00%    passed     78.59%
+ 104  taxon103    0.00%    passed     23.70%
+ 105  taxon104    0.00%    passed     35.23%
+ 106  taxon105    0.00%    passed     91.90%
+ 107  taxon106    0.00%    passed     58.24%
+ 108  taxon107    0.00%    passed     76.41%
+ 109  taxon108    0.00%    passed     98.47%
+ 110  taxon109    0.00%    passed     11.19%
+ 111  taxon110    0.00%    passed     39.94%
+ 112  taxon111    0.00%    passed     71.39%
+ 113  taxon112    0.00%    passed     45.81%
+ 114  taxon113    0.00%    failed      3.41%
+ 115  taxon114    0.00%    passed     45.38%
+ 116  taxon115    0.00%    passed     47.36%
+ 117  taxon116    0.00%    passed     46.22%
+ 118  taxon117    0.00%    passed     93.69%
+ 119  taxon118    0.00%    passed     45.20%
+ 120  taxon119    0.00%    passed     98.13%
+ 121  taxon120    0.00%    passed     30.86%
+ 122  taxon121    0.00%    passed     50.38%
+ 123  taxon122    0.00%    passed     91.36%
+ 124  taxon123    0.00%    passed     60.22%
+ 125  taxon124    0.00%    passed     92.35%
+ 126  taxon125    0.00%    passed     94.95%
+ 127  taxon126    0.00%    passed     49.53%
+ 128  taxon127    0.00%    passed     45.10%
+ 129  taxon128    0.00%    passed     21.34%
+ 130  taxon129    0.00%    passed     40.21%
+ 131  taxon130    0.00%    passed     14.87%
+ 132  taxon131    0.00%    passed     45.27%
+ 133  taxon132    0.00%    passed     70.62%
+ 134  taxon133    0.00%    passed     66.92%
+ 135  taxon134    0.00%    passed     22.66%
+ 136  taxon135    0.00%    passed     69.94%
+ 137  taxon136    0.00%    passed     91.57%
+ 138  taxon137    0.00%    passed     89.51%
+ 139  taxon138    0.00%    passed      8.66%
+ 140  taxon139    0.00%    passed     52.76%
+ 141  taxon140    0.00%    passed     96.10%
+ 142  taxon141    0.00%    passed     67.96%
+ 143  taxon142    0.00%    passed     21.76%
+ 144  taxon143    0.00%    passed     13.91%
+ 145  taxon144    0.00%    passed     10.14%
+ 146  taxon145    0.00%    passed     50.67%
+ 147  taxon146    0.00%    passed     77.26%
+ 148  taxon147    0.00%    passed     22.99%
+ 149  taxon148    0.00%    passed     17.29%
+ 150  taxon149    0.00%    passed     87.30%
+ 151  taxon150    0.00%    passed     49.14%
+ 152  taxon151    0.00%    passed     29.72%
+ 153  taxon152    0.00%    passed     72.82%
+ 154  taxon153    0.00%    passed     11.56%
+ 155  taxon154    0.00%    passed      6.85%
+ 156  taxon155    0.00%    passed     99.98%
+ 157  taxon156    0.00%    passed     74.31%
+ 158  taxon157    0.00%    passed     11.33%
+ 159  taxon158    0.00%    passed     45.92%
+ 160  taxon159    0.00%    passed     73.28%
+ 161  taxon160    0.00%    passed     72.18%
+ 162  taxon161    0.00%    passed     28.84%
+ 163  taxon162    0.00%    passed     48.30%
+ 164  taxon163    0.00%    passed     50.73%
+ 165  taxon164    0.00%    passed     89.97%
+ 166  taxon165    0.00%    passed     88.81%
+ 167  taxon166    0.00%    passed     69.72%
+ 168  taxon167    0.00%    passed     35.67%
+ 169  taxon168    0.00%    passed     44.23%
+ 170  taxon169    0.00%    passed     75.76%
+ 171  taxon170    0.00%    passed     34.91%
+ 172  taxon171    0.00%    passed     62.74%
+ 173  taxon172    0.00%    passed     50.71%
+ 174  taxon173    0.00%    passed     56.30%
+ 175  taxon174    0.00%    passed     89.49%
+ 176  taxon175    0.00%    passed     89.39%
+ 177  taxon176    0.00%    passed     45.07%
+ 178  taxon177    0.00%    passed     49.07%
+ 179  taxon178    0.00%    passed     56.79%
+ 180  taxon179    0.00%    passed     37.44%
+ 181  taxon180    0.00%    passed     33.92%
+ 182  taxon181    0.00%    passed     19.02%
+ 183  taxon182    0.00%    passed     36.54%
+ 184  taxon183    0.00%    passed     14.38%
+ 185  taxon184    0.00%    passed     83.03%
+ 186  taxon185    0.00%    failed      0.06%
+ 187  taxon186    0.00%    passed     42.42%
+ 188  taxon187    0.00%    passed     57.30%
+ 189  taxon188    0.00%    passed     23.28%
+ 190  taxon189    0.00%    passed     60.94%
+ 191  taxon190    0.00%    passed      5.84%
+ 192  taxon191    0.00%    passed     95.45%
+ 193  taxon192    0.00%    passed     80.80%
+ 194  taxon193    0.00%    passed      8.20%
+ 195  taxon194    0.00%    passed     25.25%
+ 196  taxon195    0.00%    passed     51.62%
+ 197  taxon196    0.00%    passed     36.58%
+ 198  taxon197    0.00%    passed     12.36%
+ 199  taxon198    0.00%    passed     92.72%
+ 200  taxon199    0.00%    passed     65.54%
+****  TOTAL       0.00%  12 sequences failed composition chi2 test (p-value<5%; df=3)
+Hashing sequences took 0.012 wall-clock seconds
+Checking for duplicate sequences took 0.000 wall-clock seconds
+Checking for duplicate sequences: done in 0.012553 secs using 96.18% CPU
+Printing alignment to phylip file  took 0.060 sec
+Alignment state count time was 0.003 seconds.
+Empirical state frequencies: 0.2503575000 0.2495920000 0.2504575000 0.2495930000 
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.4756360054 seconds
+Parsimony of PLL Parsimony tree was 1084583
+Alignment state count time was 0.0036680698 seconds.
+Empirical state frequencies: 0.2503575000 0.2495920000 0.2504575000 0.2495930000 
+
+ML-TREE SEARCH START WITH THE FOLLOWING PARAMETERS:
+Model of evolution: HKY+F with counted frequencies (401 free parameters)
+Fixed branch lengths: No
+Tree search algorithm: Stochastic nearest neighbor interchange
+Termination condition: 20 iterations
+NNI assessed on: 5 branches
+Phylogenetic likelihood library: No
+Branch length optimization method: Newton
+Number of Newton-Raphson steps in NNI evaluation and branch length optimization: 10 / 10
+SSE instructions: Yes
+
+NOTE: 64 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.1000000000)
+1. Initial log-likelihood: -2831300.8559369273 (took 0.0489361286 wall-clock sec)
+Rate parameters:  A-C: 1.00000  A-G: 1.04576  A-T: 1.00000  C-G: 1.00000  C-T: 1.04576  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+2. Current log-likelihood: -2772351.377 (after 1.003 wall-clock sec)
+Rate parameters:  A-C: 1.00000  A-G: 1.05278  A-T: 1.00000  C-G: 1.00000  C-T: 1.05278  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+3. Current log-likelihood: -2772193.140 (after 1.989 wall-clock sec)
+Rate parameters:  A-C: 1.00000  A-G: 1.05286  A-T: 1.00000  C-G: 1.00000  C-T: 1.05286  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+4. Current log-likelihood: -2772172.779 (after 2.761 wall-clock sec)
+Rate parameters:  A-C: 1.00000  A-G: 1.05412  A-T: 1.00000  C-G: 1.00000  C-T: 1.05412  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+5. Current log-likelihood: -2772166.227 (after 3.625 wall-clock sec)
+Rate parameters:  A-C: 1.00000  A-G: 1.05570  A-T: 1.00000  C-G: 1.00000  C-T: 1.05570  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+6. Current log-likelihood: -2772163.413 (after 4.359 wall-clock sec)
+Rate parameters:  A-C: 1.00000  A-G: 1.05660  A-T: 1.00000  C-G: 1.00000  C-T: 1.05660  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+7. Current log-likelihood: -2772162.125 (after 5.118 wall-clock sec)
+Rate parameters:  A-C: 1.00000  A-G: 1.05668  A-T: 1.00000  C-G: 1.00000  C-T: 1.05668  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+8. Current log-likelihood: -2772160.869 (after 5.829 wall-clock sec)
+Rate parameters:  A-C: 1.00000  A-G: 1.05673  A-T: 1.00000  C-G: 1.00000  C-T: 1.05673  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+9. Current log-likelihood: -2772160.105 (after 6.528 wall-clock sec)
+Rate parameters:  A-C: 1.00000  A-G: 1.05708  A-T: 1.00000  C-G: 1.00000  C-T: 1.05708  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+10. Current log-likelihood: -2772159.704 (after 7.217 wall-clock sec)
+Rate parameters:  A-C: 1.00000  A-G: 1.05751  A-T: 1.00000  C-G: 1.00000  C-T: 1.05751  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+11. Current log-likelihood: -2772159.504 (after 7.725 wall-clock sec)
+Rate parameters:  A-C: 1.00000  A-G: 1.05779  A-T: 1.00000  C-G: 1.00000  C-T: 1.05779  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+Optimal log-likelihood: -2772159.325
+Parameters optimization took 11 rounds (8.208 sec)
+Best tree printed to test_scripts/test_data/med200x10k.phy.treefile
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+0.634061s Longest distance was 9.000000
+Calculating distance matrix: done in 0.634124 secs using 99.35% CPU
+Distance calculation time: 0.654133 seconds
+Computing ML distances took 0.654793 sec (of wall-clock time) 0.646674 sec (of CPU time)
+WARNING: Some pairwise ML distances are too long (saturated)
+Setting up auxiliary I and S matrices: done in 0.00109792 secs using 98.55% CPU
+Constructing RapidNJ tree: done in 0.002455 secs using 261.8% CPU
+Computing RapidNJ tree took 0.003634 sec (of wall-clock time) 0.007592 sec (of CPU time)
+Computing RapidNJ tree (from in-memory) distance matrix took 0.005 sec.
+Time taken to write distance file: 0.013 seconds 
+Loading tree (from file test_scripts/test_data/med200x10k.phy.bionj) took 0.001 sec.
+Wall-clock time spent creating initial tree was 0.015 seconds
+Log-likelihood of RapidNJ tree: -2772012.873
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 55.859 second
+Computing log-likelihood of 98 initial trees ... 50.801 seconds
+Current best score: -2772012.873
+
+Do NNI search on 20 best initial trees
+Optimizing NNI: done in 8.19649 secs using 99.9% CPU
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -2771992.848 (took 0.000 wall-clock sec)
+Rate parameters:  A-C: 1.00000  A-G: 1.03344  A-T: 1.00000  C-G: 1.00000  C-T: 1.03344  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+Rate parameters:  A-C: 1.00000  A-G: 1.03517  A-T: 1.00000  C-G: 1.00000  C-T: 1.03517  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+Rate parameters:  A-C: 1.00000  A-G: 1.03377  A-T: 1.00000  C-G: 1.00000  C-T: 1.03377  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+Rate parameters:  A-C: 1.00000  A-G: 1.03332  A-T: 1.00000  C-G: 1.00000  C-T: 1.03332  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+Rate parameters:  A-C: 1.00000  A-G: 1.03275  A-T: 1.00000  C-G: 1.00000  C-T: 1.03275  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+Rate parameters:  A-C: 1.00000  A-G: 1.03216  A-T: 1.00000  C-G: 1.00000  C-T: 1.03216  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+Rate parameters:  A-C: 1.00000  A-G: 1.03170  A-T: 1.00000  C-G: 1.00000  C-T: 1.03170  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+Rate parameters:  A-C: 1.00000  A-G: 1.03129  A-T: 1.00000  C-G: 1.00000  C-T: 1.03129  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+Rate parameters:  A-C: 1.00000  A-G: 1.03098  A-T: 1.00000  C-G: 1.00000  C-T: 1.03098  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+Rate parameters:  A-C: 1.00000  A-G: 1.03067  A-T: 1.00000  C-G: 1.00000  C-T: 1.03067  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+Rate parameters:  A-C: 1.00000  A-G: 1.03059  A-T: 1.00000  C-G: 1.00000  C-T: 1.03059  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+Rate parameters:  A-C: 1.00000  A-G: 1.03051  A-T: 1.00000  C-G: 1.00000  C-T: 1.03051  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+Optimal log-likelihood: -2771988.131
+BETTER TREE FOUND at iteration 1: -2771988.131
+Iteration 1 / LogL: -2771988.131 / Time: 0h:2m:33s
+Optimizing NNI: done in 59.8687 secs using 100% CPU
+Iteration 2 / LogL: -2772101.543 / Time: 0h:3m:33s
+Optimizing NNI: done in 85.5883 secs using 99.98% CPU
+Iteration 3 / LogL: -2772113.246 / Time: 0h:4m:59s
+Optimizing NNI: done in 82.0071 secs using 99.99% CPU
+Iteration 4 / LogL: -2772092.651 / Time: 0h:6m:21s
+Optimizing NNI: done in 23.9428 secs using 99.97% CPU
+Iteration 5 / LogL: -2772126.105 / Time: 0h:6m:45s
+Optimizing NNI: done in 34.5468 secs using 99.91% CPU
+Iteration 6 / LogL: -2772142.982 / Time: 0h:7m:20s
+Optimizing NNI: done in 38.5269 secs using 99.96% CPU
+Iteration 7 / LogL: -2772140.606 / Time: 0h:7m:59s
+Optimizing NNI: done in 84.3132 secs using 100% CPU
+Iteration 8 / LogL: -2772105.820 / Time: 0h:9m:23s
+Optimizing NNI: done in 74.6081 secs using 99.94% CPU
+Iteration 9 / LogL: -2772106.018 / Time: 0h:10m:38s
+Optimizing NNI: done in 16.3753 secs using 99.91% CPU
+Iteration 10 / LogL: -2772175.029 / Time: 0h:10m:54s
+Optimizing NNI: done in 19.4045 secs using 100% CPU
+Iteration 11 / LogL: -2772129.309 / Time: 0h:11m:14s
+Optimizing NNI: done in 69.3301 secs using 99.98% CPU
+Iteration 12 / LogL: -2772115.271 / Time: 0h:12m:23s
+Optimizing NNI: done in 22.9356 secs using 99.98% CPU
+Iteration 13 / LogL: -2772129.450 / Time: 0h:12m:46s
+Optimizing NNI: done in 58.8778 secs using 99.97% CPU
+Iteration 14 / LogL: -2772135.865 / Time: 0h:13m:45s
+Optimizing NNI: done in 80.1168 secs using 99.96% CPU
+Iteration 15 / LogL: -2772090.333 / Time: 0h:15m:5s
+Optimizing NNI: done in 10.6604 secs using 100% CPU
+Iteration 16 / LogL: -2772206.146 / Time: 0h:15m:16s
+Optimizing NNI: done in 78.4267 secs using 99.99% CPU
+Iteration 17 / LogL: -2772161.601 / Time: 0h:16m:35s
+Optimizing NNI: done in 48.3449 secs using 100% CPU
+Iteration 18 / LogL: -2772147.138 / Time: 0h:17m:23s
+Optimizing NNI: done in 72.9546 secs using 99.97% CPU
+Iteration 19 / LogL: -2772116.405 / Time: 0h:18m:36s
+Optimizing NNI: done in 17.6594 secs using 100% CPU
+Iteration 20 / LogL: -2772176.144 / Time: 0h:18m:54s
+Best tree printed to test_scripts/test_data/med200x10k.phy.treefile
+Finish initializing candidate tree set (20)
+Current best tree score: -2771988.131 / CPU time: 1103.615
+Number of iterations: 20
+TREE SEARCH COMPLETED AFTER 20 ITERATIONS / Time: 0h:18m:54s
+
+Log-likelihoods of 5 best candidate trees: 
+-2771988.131 -2772090.333 -2772092.651 -2772101.543 -2772105.820 
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -2771988.131 (took 0.024 wall-clock sec)
+Rate parameters:  A-C: 1.00000  A-G: 1.03020  A-T: 1.00000  C-G: 1.00000  C-T: 1.03020  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+2. Current log-likelihood: -2771988.005 (after 0.497 wall-clock sec)
+Rate parameters:  A-C: 1.00000  A-G: 1.03011  A-T: 1.00000  C-G: 1.00000  C-T: 1.03011  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+3. Current log-likelihood: -2771987.751 (after 1.316 wall-clock sec)
+Rate parameters:  A-C: 1.00000  A-G: 1.02958  A-T: 1.00000  C-G: 1.00000  C-T: 1.02958  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+4. Current log-likelihood: -2771987.269 (after 1.935 wall-clock sec)
+Rate parameters:  A-C: 1.00000  A-G: 1.02844  A-T: 1.00000  C-G: 1.00000  C-T: 1.02844  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+5. Current log-likelihood: -2771986.438 (after 2.642 wall-clock sec)
+Rate parameters:  A-C: 1.00000  A-G: 1.02671  A-T: 1.00000  C-G: 1.00000  C-T: 1.02671  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+6. Current log-likelihood: -2771985.707 (after 3.320 wall-clock sec)
+Rate parameters:  A-C: 1.00000  A-G: 1.02572  A-T: 1.00000  C-G: 1.00000  C-T: 1.02572  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+7. Current log-likelihood: -2771985.177 (after 3.939 wall-clock sec)
+Rate parameters:  A-C: 1.00000  A-G: 1.02580  A-T: 1.00000  C-G: 1.00000  C-T: 1.02580  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+8. Current log-likelihood: -2771984.947 (after 4.554 wall-clock sec)
+Rate parameters:  A-C: 1.00000  A-G: 1.02580  A-T: 1.00000  C-G: 1.00000  C-T: 1.02580  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+9. Current log-likelihood: -2771984.875 (after 5.350 wall-clock sec)
+Rate parameters:  A-C: 1.00000  A-G: 1.02578  A-T: 1.00000  C-G: 1.00000  C-T: 1.02578  G-T: 1.00000
+Base frequencies:  A: 0.250  C: 0.250  G: 0.250  T: 0.250
+Optimal log-likelihood: -2771984.856
+Parameters optimization took 9 rounds (5.852 sec)
+BEST SCORE FOUND : -2771984.856
+Total tree length: 453.931
+
+Total number of iterations: 20
+CPU time used for tree search: 1102.286 sec (0h:18m:22s)
+Wall-clock time used for tree search: 1103.616 sec (0h:18m:23s)
+Total CPU time used: 1138.904 sec (0h:18m:58s)
+Total wall-clock time used: 1140.203 sec (0h:19m:0s)
+Best tree printed to test_scripts/test_data/med200x10k.phy.treefile
+
+Analysis results written to: 
+  IQ-TREE report:                test_scripts/test_data/med200x10k.phy.iqtree
+  Maximum-likelihood tree:       test_scripts/test_data/med200x10k.phy.treefile
+  Likelihood distances:          test_scripts/test_data/med200x10k.phy.mldist
+  Screen log file:               test_scripts/test_data/med200x10k.phy.log
+
+Date and Time: Mon Nov  2 15:57:09 2026
