@@ -169,7 +169,7 @@ host RAM limit (`-mem 40G`), and CPU thread count (`-nt 8`)**:
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **B1** | Parameter opt only (`-n 0`) | **5m 11s** (`310.73 s`) | — | **5h 23m 47s** (`19,427.0 s`) | **62.52×** | — | 25,569 MiB | **0** |
 | **B2** | Fixed ML tree (`-n 0 -te`) | **4m 30s** (`269.95 s`) | — | **3h 55m 53s** (`14,152.66 s`) | **52.43×** | — | 25,569 MiB | **0** |
-| **B3** | NNI tree search (`-n 2`, 98 starts) | **1h 00m 44s** (`3,644.03 s`) | **21m 39s** (`1,299.68 s`) | *In progress* | *TBD* | **2.80×** | 26,409 MiB | **0** |
+| **B3** | NNI tree search (`-n 2`, 98 starts) | **1h 00m 44s** (`3,644.03 s`) | **21m 39s** (`1,299.68 s`) | **29h 38m**(`106,688 s`) | **29.28x** | **2.80×** | 26,409 MiB | **0** |
 | **B4** | NNI tree search (`-n 10`, 98 starts) | **1h 06m 49s** (`4,009.52 s`) | **24m 27s** (`1,466.59 s`) | *In progress* | *TBD* | **2.73×** | 29,735 MiB | **0** |
 
 *(Note on `B3` -> `B4` NNI scaling: Increasing full NNI tree-search iterations
